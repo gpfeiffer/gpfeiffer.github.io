@@ -1,0 +1,292 @@
+# Publication pages: one record per entry in publications.tex.
+# "match" is the DOI, arXiv id or a piece of the title that identifies the entry.
+# "figure" is an image in images/papers/; "abstract" is an HTML fragment
+# (maths in \( \) for MathJax).
+
+- slug: characters-of-finite-coxeter-groups
+  match: "10.1093/oso/9780198502500.001.0001"
+  abstract_heading: About the book
+  abstract: |
+    <p>Finite Coxeter groups and related structures arise naturally in several branches of mathematics, for example, the theory of Lie algebras and algebraic groups. The corresponding Iwahori-Hecke algebras are obtained by a certain deformation process. They have applications in the representation theory of groups of Lie type and the theory of knots and links. The aim of this book is to develop the theory of conjugacy classes and irreducible characters, both for finite Coxeter groups and the associated Iwahori-Hecke algebras. The topics range from classical results to more recent developments and are treated in a coherent and self-contained way. This is the first book which develops these subjects both from a theoretical and an algorithmic point of view in a systematic way. All types of finite Coxeter groups are covered.</p>
+
+- slug: parabolic-normalizers
+  match: "2509.15850"
+  figure: parabolic-normalizers.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>We revisit the structure of the normalizer \(N_W(P)\) of a parabolic subgroup \(P\) in a finite Coxeter group \(W\), originally described by Howlett. Building on Howlett's Lemma, which provides canonical complements for reflection subgroups, and inspired by a recent construction of Serre for involution centralizers, we refine this understanding by interpreting \(N_W(P)\) as a subdirect product via Goursat's Lemma. Central to our approach is a Galois connection on the lattice of parabolic subgroups, which leads to a new decomposition \begin{align*} N_W(P) \cong (P \times Q) \rtimes ((A \times B) \rtimes C)\text, \end{align*} where each subgroup reflects a structural feature of the ambient Coxeter system. This perspective yields a more symmetric description of \(N_W(P)\), organized around naturally associated reflection subgroups on mutually orthogonal subspaces of the reflection representation of \(W\). Our analysis provides new conceptual clarity and includes a case-by-case classification for all irreducible finite Coxeter groups.</p>
+
+- slug: young-natural-representations
+  match: "2412.11223"
+  abstract: |
+    <p>We provide an algorithmic framework for the computation of explicit representing matrices for all irreducible representations of a generalized symmetric group \(\Grin_n\), i.e., a wreath product of cyclic group of order \(r\) with the symmetric group \(\Symm_n\). The basic building block for this framework is the Specht matrix, a matrix with entries \(0\) and \(\pm1\), defined in terms of pairs of certain words. Combinatorial objects like Young diagrams and Young tableaus arise naturally from this setup. In the case \(r = 1\), we recover Young's natural representations of the symmetric group. For general \(r\), a suitable notion of pairs of \(r\)-words is used to extend the construction to generalized symmetric groups. Separately, for \(r = 2\), where \(\Grin_n\) is the Weyl group of type \(B_n\), a different construction is based on a notion of pairs of biwords.</p>
+
+- slug: invariants-and-semi-invariants
+  match: "2009.12847"
+  figure: invariants-and-semi-invariants.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>Suppose V is a finite dimensional, complex vector space, A is a finite set of codimension one subspaces of V, and G is a finite subgroup of the general linear group GL(V) that permutes the hyperplanes in A. In this paper we study invariants and semi-invariants in the graded QG-module H^*(M(A)), where M(A) denotes the complement in V of the hyperplanes in A and H^*( . ) denotes rational singular cohomology, in the case when A is a reflection arrangement and the pair (A,G) arises from a reflection coset. Our main result is the construction of an explicit, natural (from the point of view of Coxeter groups) basis of the space of invariants, H^*(M(A))^G. In addition to leading to a proof of the description of the space of invariants conjectured by Felder and Veselov for Coxeter groups that does not rely on computer calculations, this construction provides an extension of this description of the space of invariants to arbitrary finite, complex reflection groups. The main result also leads to simplifications of some cohomology computations of Lehrer, Callegaro-Marin, and Marin.</p>
+
+- slug: centers-of-hecke-algebras
+  match: "2112.10853"
+  figure: centers-of-hecke-algebras.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>We provide a dual version of the Geck–Rouquier Theorem on the center of an Iwahori–Hecke algebra, which also covers the complex case. For the eight complex reflection groups of rank \(2\), for which the symmetrising trace conjecture is known to be true, we provide a new faithful matrix model for their Hecke algebra \(H\). These models enable concrete calculations inside \(H\). For each of the eight groups, we compute an explicit integral basis of the center of \(H\).</p>
+
+- slug: left-connected-subalgebra
+  match: "2109.01473"
+  figure: left-connected-subalgebra.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>A Coxeter group of classical type \(A_n\), \(B_n\) or \(D_n\) contains a chain of subgroups of the same type. We show that intersections of conjugates of these subgroups are again of the same type, and make precise in which sense and to what extent this property is exclusive to the classical types of Coxeter groups. As the main tool for the proof we use Solomon's descent algebra. Using Stirling numbers, we express certain basis elements of the descent algebra as polynomials and derive explicit multiplication formulas for a commutative subalgebra of the descent algebra.</p>
+
+- slug: maximal-order-abelian-subgroups
+  match: "1601.07812"
+  abstract: |
+    <p>In this note we give a classification of the Maximal order Abelian subgroups of finite irreducible Coxeter groups. We also prove a Weyl group analogue of Cartan's theorem that all maximal tori in a connected compact Lie group are conjugate.</p>
+
+- slug: invariants-of-coxeter-arrangements
+  match: "1810.02563"
+  figure: invariants-of-coxeter-arrangements.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>We refine Brieskorn's study of the cohomology of the complement of the reflection arrangement of a finite Coxeter group \(W\). As a result we complete the verification of a conjecture by Felder and Veselov that gives an explicit basis of the space of \(W\)-invariants in this cohomology ring.</p>
+
+- slug: varchenko-determinant
+  match: "1711.01146"
+  figure: varchenko-determinant.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>The Varchenko determinant is the determinant of a matrix defined from an arrangement of hyperplanes. Varchenko proved that this determinant has a beautiful factorization. It is, however, not possible to use this factorization to compute a Varchenko determinant from a certain level of complexity. Precisely at this point, we provide an explicit formula of this determinant for the hyperplane arrangements associated to the finite Coxeter groups. The intersections of hyperplanes with the chambers of such arrangements have nice properties which play a central role for the calculation of their relating determinants.</p>
+
+- slug: table-of-marks-direct-product
+  match: "1704.03433"
+  figure: table-of-marks-direct-product.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>We present a method for computing the table of marks of a direct product of finite groups. In contrast to the character table of a direct product of two finite groups, its table of marks is not simply the Kronecker product of the tables of marks of the two groups. Based on a decomposition of the inclusion order on the subgroup lattice of a direct product as a relation product of three smaller partial orders, we describe the table of marks of the direct product essentially as a matrix product of three class incidence matrices. Each of these matrices is in turn described as a sparse block diagonal matrix. As an application, we use a variant of this matrix product to construct a ghost ring and a mark homomorphism for the rational double Burnside algebra of the symmetric group~\(S_3\).</p>
+
+- slug: complexity-of-hecke-multiplication
+  match: "1512.05319"
+  figure: complexity-of-hecke-multiplication.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>We present new efficient data structures for elements of Coxeter groups of type \(A_m\) and their associated Iwahori–Hecke algebras \(H(A_m)\). Usually, elements of \(H(A_m)\) are represented as simple coefficient list of length \(M = (m+1)!\) with respect to the standard basis, indexed by the elements of the Coxeter group. In the new data structure, elements of \(H(A_m)\) are represented as nested coefficient lists. While the cost of addition is the same in both data structures, the new data structure leads to a huge improvement in the cost of multiplication in~\(H(A_m)\).</p>
+
+- slug: bmr-freeness-conjecture
+  match: "1411.4760"
+  figure: bmr-freeness-conjecture.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>We prove the freeness conjecture of Broue, Malle and Rouquier for the Hecke algebras associated to the primitive complex 2-reflection groups with a single conjugacy class of reflections.</p>
+
+- slug: coxeter-arrangements-rank-seven-eight
+  match: "1403.6227"
+  figure: coxeter-arrangements-rank-seven-eight.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>In this paper we extend the computations in parts I and II of this series of papers and complete the proof of a conjecture of Lehrer and Solomon expressing the character of a finite Coxeter group W acting on the pth graded component of its Orlik-Solomon algebra as a sum of characters induced from linear characters of centralizers of elements of W for groups of rank seven and eight. For classical Coxeter groups, these characters are given using a formula that is expected to hold in all ranks.</p>
+
+- slug: cohomology-and-descent-algebra
+  match: "1101.2075"
+  abstract: |
+    <p>We refine a conjecture by Lehrer and Solomon on the structure of the Orlik-Solomon algebra of a finite Coxeter group \(W\) and relate it to the descent algebra of \(W\). As a result, we claim that both the group algebra of \(W\), as well as the Orlik-Solomon algebra of \(W\) can be decomposed into a sum of induced one-dimensional representations of element centralizers, one for each conjugacy class of elements of \(W\). We give a uniform proof of the claim for symmetric groups. In addition, we prove that a relative version of the conjecture holds for every pair \((W, W_L)\), where \(W\) is arbitrary and \(W_L\) is a parabolic subgroup of \(W\) all of whose irreducible factors are of type \(A\).</p>
+
+- slug: reflection-subgroups
+  match: "1101.5893"
+  figure: reflection-subgroups.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>Let \(W\) be a finite Coxeter group. We classify the reflection subgroups of \(W\) up to conjugacy and give necessary and sufficient conditions for the map that assigns to a reflection subgroup \(R\) of \(W\) the conjugacy class of its Coxeter elements to be injective, up to conjugacy.</p>
+
+- slug: integer-sequences-subgroup-pattern
+  match: "1211.1911"
+  figure: integer-sequences-subgroup-pattern.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>The subgroup pattern of a finite group \(G\) is the table of marks of \(G\) together with a list of representatives of the conjugacy classes of subgroups of \(G\). In this article we describe a collection of sequences realized by the subgroup pattern of the symmetric group.</p>
+
+- slug: quiver-of-descent-algebra-symmetric-group
+  match: "1206.0327"
+  figure: quiver-of-descent-algebra-symmetric-group.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>We describe a presentation for the descent algebra of the symmetric group \(\sym{n}\) as a quiver with relations. This presentation arises from a new construction of the descent algebra as a homomorphic image of an algebra of forests of binary trees which can be identified with a subspace of the free Lie algebra. In this setting, we provide a new short proof of the known fact that the quiver of the descent algebra of \(\sym{n}\) is given by restricted partition refinement. Moreover, we describe certain families of relations and conjecture that for fixed \(n\in\mathbb{N}\), the finite set of relations from these families that are relevant for the descent algebra of \(\sym{n}\) generates the ideal of relations, and hence yields an explicit presentation by generators and relations of the algebra.</p>
+
+- slug: coxeter-arrangements-rank-five-six
+  match: "1201.4775"
+  figure: coxeter-arrangements-rank-five-six.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>In recent papers we have refined a conjecture of Lehrer and Solomon expressing the character of a finite Coxeter group \(W\) acting on the \(p\)th graded component of its Orlik-Solomon algebra as a sum of characters induced from linear characters of centralizers of elements of \(W\). Our refined conjecture relates the character above to a component of a decomposition of the regular character of \(W\) related to Solomon's descent algebra of \(W\). The refined conjecture has been proved for symmetric and dihedral groups, as well as finite Coxeter groups of rank three and four. In this paper, the second in a series of three dealing with groups of rank up to eight (and in particular, all exceptional Coxeter groups), we prove the conjecture for finite Coxeter groups of rank five and six, further developing the algorithmic tools described in the previous article. The techniques developed and implemented in this paper provide previously unknown decompositions of the regular and Orlik-Solomon characters of the groups considered.</p>
+
+- slug: coxeter-arrangements-rank-three-four
+  match: "1110.0120"
+  figure: coxeter-arrangements-rank-three-four.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>In recent papers we have refined a conjecture of Lehrer and Solomon expressing the characters of a finite Coxeter group \(W\) afforded by the homogeneous components of its Orlik-Solomon algebra as sums of characters induced from linear characters of centralizers of elements of \(W\). Our refined conjecture also relates the Orlik-Solomon characters above to the terms of a decomposition of the regular character of \(W\) related to the descent algebra of \(W\). A consequence of our conjecture is that both the regular character of \(W\) and the character of the Orlik-Solomon algebra have parallel, graded decompositions as sums of characters induced from linear characters of centralizers of elements of \(W\), one for each conjugacy class of elements of \(W\). The refined conjecture has been proved for symmetric and dihedral groups. In this paper we develop algorithmic tools to prove the conjecture computationally for a given finite Coxeter group. We use these tools to verify the conjecture for all finite Coxeter groups of rank three and four, thus providing previously unknown decompositions of the regular characters and the Orlik-Solomon characters of these groups.</p>
+
+- slug: table-of-marks-cyclic-extension
+  match: "1105.4064"
+  figure: table-of-marks-cyclic-extension.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>The subgroup pattern of a finite groups \(G\) is the table of marks of \(G\) together with a list of representatives of the conjugacy classes of subgroups of \(G\). In this article we present an algorithm for the computation of the subgroup pattern of a cyclic extension of \(G\) from the subgroup pattern of \(G\). Repeated application of this algorithm yields an algorithm for the computation of the table of marks of a solvable group \(G\), along a composition series of \(G\).</p>
+
+- slug: inductive-approach-coxeter-arrangements
+  match: "1104.0551"
+  figure: inductive-approach-coxeter-arrangements.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>In a recent paper we claimed that both the group algebra of a finite Coxeter group \(W\) as well as the Orlik-Solomon algebra of \(W\) can be decomposed into a sum of induced one-dimensional representations of centralizers, one for each conjugacy class of elements of \(W\), and gave a uniform proof of this claim for symmetric groups. In this note we outline an inductive approach to our conjecture. As an application of this method, we prove the inductive version of the conjecture for finite Coxeter groups of rank up to 2.</p>
+
+- slug: element-centralizers
+  match: "1005.1186"
+  figure: element-centralizers.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>The normalizer \(N_W(W_J)\) of a standard parabolic subgroup \(W_J\) of a finite Coxeter group \(W\) splits over the parabolic subgroup with complement \(N_J\) consisting of certain minimal length coset representatives of \(W_J\) in \(W\). In this note we show that (with the exception of a small number of cases arising from a situation in Coxeter groups of type \(D_n\)) the centralizer \(C_W(w)\) of an element \(w \in W\) is in a similar way a semidirect product of the centralizer of \(w\) in a suitable small parabolic subgroup \(W_J\) with complement isomorphic to the normalizer complement \(N_J\).</p>
+
+- slug: quiver-presentation-descent-algebra
+  match: "0709.3914"
+  figure: quiver-presentation-descent-algebra.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>The descent algebra \(Σ(W)\) is a subalgebra of the group algebra \(\Q W\) of a finite Coxeter group \(W\), which supports a homomorphism with nilpotent kernel and commutative image in the character ring of \(W\). Thus \(Σ(W)\) is a basic algebra, and as such it has a presentation as a quiver with relations. Here we construct \(Σ(W)\) as a quotient of a subalgebra of the path algebra of the Hasse diagram of the Boolean lattice of all subsets of \(S\), the set of simple reflections in \(W\). From this construction we obtain some general information about the quiver of \(Σ(W)\) and an algorithm for the construction of a quiver presentation for the descent algebra \(Σ(W)\) of any given finite Coxeter group \(W\).</p>
+
+- slug: around-solomons-descent-algebras
+  match: "math/0601317"
+  figure: around-solomons-descent-algebras.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>We study different problems related to the Solomon's descent algebra \(Σ(W)\) of a finite Coxeter group \((W,S)\): positive elements, morphisms between descent algebras, Loewy length... One of the main result is that, if \(W\) is irreducible and if the longest element is central, then the Loewy length of \(Σ(W)\) is equal to \(\lceil |S| / 2 \rceil\).</p>
+
+- slug: unit-group-burnside-ring
+  match: "0808.1232"
+  figure: unit-group-burnside-ring.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>In this note we present an algorithm for the construction of the unit group of the Burnside ring \(Ω(G)\) of a finite group \(G\) from a list of representatives of the conjugacy classes of subgroups of G.</p>
+
+- slug: special-involutions
+  match: "math/0406014"
+  abstract: |
+    <p>The conjugacy classes of so-called special involutions parameterize the constituents of the action of a finite Coxeter group on the cohomology of the complement of its complexified hyperplane arrangement. In this note we give a short intrinsic characterisation of special involutions in terms of so-called bulky parabolic subgroups.</p>
+
+- slug: counting-transitive-relations
+  match: "Counting Transitive Relations"
+  figure: counting-transitive-relations.png
+  figure_note: "From the author’s preprint."
+  abstract: |
+    <p>In order to count partial orders on a set of n points, it seems necessary to explicitly construct a representative of every isomorphism type. While that is done, one might as well determine their automorphism groups. In this note it is shown how several other types of binary relations can be counted, based on an explicit enumeration of the partial orders and their automorphism groups. A partial order is a transitive, reflexive, and antisymmetric binary relation. Here we determine the number of quasi-orders q(n) (or finite topologies or transitive digraphs or transitive reflexive relations), the number of “soft” orders s(t) (or transitive antisymmetric relations), and the number of transitive relations t(n) on n points in terms of numbers of partial orders with a given automorphism group.</p>
+
+- slug: distributive-coset-graphs
+  match: "10.1515/jgth.2003.021"
+  abstract: |
+    <p>Let W be a finite Coxeter group, W<sub>J</sub> a parabolic subgroup of W and X<sub>J</sub> the set of distinguished coset representatives of W<sub>J</sub> in W equipped with the induced weak Bruhat ordering of W . All instances when X<sub>J</sub> is a distributive lattice are known. In this note we present a new short conceptual proof of this result.</p>
+
+- slug: p-modular-descent-algebras
+  match: "0706.2908"
+  figure: p-modular-descent-algebras.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>The concept of descent algebras over a field of characteristic zero is extended to define descent algebras over a field of prime characteristic. Some basic algebraic structure of the latter, including its radical and irreducible modules, is then determined. The decomposition matrix of the descent algebras of Coxeter group types \(A\), \(B\), and \(D\) are calculated, and used to derive a description of the decomposition matrix of an arbitrary descent algebra. The Cartan matrix of a variety of descent algebras over a finite field is then obtained.</p>
+
+- slug: computing-transformation-semigroups
+  match: "10.1006/jsco.2000.0406"
+  figure: computing-transformation-semigroups.png
+  figure_note: "From the author’s preprint."
+  abstract: |
+    <p>This paper describes algorithms for computing the structure of finite transformation semigroups. The algorithms depend crucially on a new data structure for an R-class in terms of a group and an action. They provide for local computations, concerning a single R-class, without computing the whole semigroup, as well as for computing the global structure of the semigroup. The algorithms have been implemented in the share package MONOID within the GAP system for computational algebra.</p>
+
+- slug: twisted-conjugacy-classes
+  match: "10.1006/jabr.1999.8253"
+  figure: twisted-conjugacy-classes.png
+  figure_note: "From the author’s preprint."
+  abstract: |
+    <p>Let W be a finite Coxeter group and F be an automorphism of W which leaves the set of generators of W invariant. We establish certain properties of elements of minimal length in the F-conjugacy classes of W which allow us to define character tables for the corresponding twisted Iwahori-Hecke algebras. These results are extensions of results obtained by Geck and Pfeiffer in the case where F is trivial.</p>
+
+- slug: possible-permutation-characters
+  match: "10.1006/jsco.1998.0217"
+  figure: possible-permutation-characters.png
+  figure_note: "From the author’s preprint."
+  abstract: |
+    <p>We describe three different methods to compute all those characters of a finite group that have certain properties of transitive permutation characters. Firstly, a combinatorial approach can be used to enumerate vectors of multiplicities. Secondly, these characters can be found as certain integral solutions of a system of inequalities. Thirdly, they are calculated via Gaussian elimination. The methods are used to determine these characters for some finite groups and runtimes are listed. In the final section, a permutation character of the Lyons group is constructed.</p>
+
+- slug: groups-and-actions-in-transformation-semigroups
+  match: "10.1007/PL00004628"
+  abstract: |
+    <p>Let S be a transformation semigroup of degree n. To each element s in S we associate a permutation group G<sub>R</sub>(s) acting on the image of s, and we find a natural generating set for this group. It turns out that the R-class of s is a disjoint union of certain sets, each having size equal to the size of G<sub>R</sub>(s). As a consequence, we show that two R-classes containing elements with equal images have the same size, even if they do not belong to the same D-class. By a certain duality process we associate to s another permutation group G<sub>L</sub>(s) on the image of s, and prove analogous results for the L-class of S. Finally we prove that the Schützenberger group of the H-class of s is isomorphic to the intersection of G<sub>R</sub>(s) and G<sub>L</sub>(s). The results of this paper can also be applied in new algorithms for investigating transformation semigroups, which will be described in a forthcoming paper.</p>
+
+- slug: subgroups-of-m24
+  match: "10.1080/10586458.1997.10504613"
+  figure: subgroups-of-m24.png
+  figure_note: "From the author’s preprint."
+  abstract: |
+    <p>Let G be a finite group. The table of marks of G arises from a characterization of the permutation representations of G by certain numbers of fixed points. It provides a compact description of the subgroup lattice of G and enables explicit calculations in the Burnside ring of G. In this article we introduce a method for constructing the table of marks of G from tables of marks of proper subgroups of G. An implementation of this method is available in the GAP language. These computer programs are used to construct the table of marks of the sporadic simple Mathieu group M<sub> 24 </sub>. The final section describes how to derive information about the structure of G from its table of marks via the investigation of certain Möbius functions and the idempotents of the Burnside ring of G. The appendix contains tables with detailed information about M<sub> 24 </sub> and other groups.</p>
+
+- slug: character-values-type-b
+  match: "10.1007/978-1-4612-4124-9_13"
+  figure: character-values-type-b.png
+  figure_note: "From the author’s preprint."
+  abstract: |
+    <p>In this article we determine the character table of the generic Iwahori-Hecke algebra of type B. The main result follows from two deformations of the Murnaghan-Nakayama formula for the character values of symmetric groups. These two results are derived in the more general context of cyclotomic algebras of type B which have recently been defined by Broué and Malle and by Ariki and Koike.</p>
+
+- slug: chevie
+  match: "10.1007/s002000050027"
+
+- slug: young-characters
+  match: "10.1006/jabr.1994.1243"
+  abstract: |
+    <p>In this note we investigate representations induced from subalgebras corresponding to parabolic subgroups of a finite Weyl group. This leads us to a formula for the <i>Young character</i> values on Coxeter basis elements of the associated Iwahori-Hecke algebra. In the second section we will derive from these the values of the irreducible characters on Coxeter basis elements of type \(A_n\). This enables us to give in a third section an elementary proof of a Murnaghan-Nakayama formula for the character table of Iwahori-Hecke Algebras of type \(A\) by means of the Littlewood-Richardson rule.</p>
+
+- slug: character-tables-of-weyl-groups
+  match: "Character tables of"
+  abstract: |
+    <p>The character tables of symmetric groups were already known to Frobenius. Meanwhile many people have contributed to the representation theory of symmetric groups and related topics. A self contained overview of the theory is given in the book <i> Representation Theory of the Symmetric Group </i> by James and Kerber. We will use this book as a guideline for an implementation of the character tables of the series of Weyl groups of type A, B, and D and some related groups. We will also prove two theorems about character values of wreath products with symmetric groups and Weyl groups of type D. For the exceptional Weyl groups of type G2, F4, E6, E7 or E8 we will identify the characters as they are stored in the GAP library with their labels in Carter's book <i> Finite Groups of Lie Type: Conjugacy Classes and Complex Characters.</i></p>
+
+- slug: irreducible-characters-of-hecke-algebras
+  match: "10.1006/aima.1993.1056"
+
+- slug: unipotent-characters-d4
+  match: "10.1007/BF02567762"
+  abstract: |
+    <p>Let q be an odd prime power and D<sub>4</sub>(q) be a finite Chevalley group with root system of type D<sub>4</sub> . In this paper we determine the values of the unipotent characters of D<sub>4</sub>(q) , based on G.Lusztig's parametrization of characters and on the recent work of L.Lambe and B.Srinivasan on the Green functions for some classical groups. We emphazise the role of the computer algebra systems GAP and MAPLE for computations in the Weyl group and symbolic calculations with characters. The results will then be applied to answer some questions concerning the modular representation theory of D<sub>4</sub>(q) . In particular, we show that the unique cuspidal unipotent character of D<sub>4</sub>(q) remains irreducible as l -modular Brauer character, for all primes l not dividing q .</p>
+
+- slug: dissertation
+  match: "Charakterwerte von Iwahori"
+  figure: dissertation.png
+  figure_note: "From the thesis."
+  abstract_heading: Zusammenfassung
+  abstract_lang: de
+  abstract: |
+    <p>Eine Iwahori-Hecke-Algebra kann man sich grob als Deformation der Gruppenalgebra einer Weylgruppe vorstellen. Sie besitzt eine Basis, die durch die Elemente der Weylgruppe parametrisiert ist, und deren Multiplikation über diejenige der Weylgruppe beschrieben werden kann. Nun wird die Struktur einer endlichen Gruppe vom Lie-Typ in großen Teilen von ihrer Weylgruppe kontrolliert. So spielen auch die Iwahori-Hecke-Algebren in der Darstellungstheorie endlicher Gruppen vom Lie-Typ als Endomorphismenringe gewisser induzierter Moduln eine wichtige Rolle. Die Definition der Charaktertafel einer Iwahori-Hecke-Algebra als einer quadratischen Matrix gewisser Charakterwerte beruht auf einer interessanten Eigenschaft der Konjugiertenklassen von Weylgruppen. Diese bewirkt, daß für jede Iwahori-Hecke-Algebra der Charakterwert auf Elementen minimaler Länge in ihrer Konjugiertenklasse in der Weylgruppe unabhängig von der tatsächlichen Wahl des Elements ist. Für die drei Serien der klassischen Typen von Iwahori-Hecke-Algebren werden in dieser Arbeit Rekursionsformeln zur Berechnung ihrer Charaktertafeln hergeleitet. Vorbild für diese Formeln ist die Murnaghan-Nakayama-Formel zur Berechnung der Charaktertafel der symmetrischen Gruppe. Erhältlich als DVI -Datei (307 kB) und als PostScript -Datei (211 kB).</p>
+
+- slug: diplomarbeit
+  match: "Von Permutationscharakteren"
+  figure: diplomarbeit.png
+  figure_note: "From the thesis."
+
+- slug: bmm-trace-conjecture
+  match: "2611.21912"
+  figure: bmm-trace-conjecture.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>We prove the symmetrising trace conjecture of Broué, Malle and Michel for the generic Hecke algebras of all exceptional complex reflection groups, and we treat the remaining case of the infinite series, so that the conjecture now holds for all complex reflection groups. A key ingredient is a new family of bases, constructed via breadth-first search, which generalise the standard basis of an Iwahori-Hecke algebra; they provide a uniform proof of the freeness conjecture of Broué, Malle and Rouquier for these groups, and a model for computing in the Hecke algebras. The canonical trace is then obtained from other bases: generalisations of the \(z\)-bases of earlier work for the smaller groups, and bases built along towers of parabolic subgroups for the largest ones. The verification for each group reduces to a finite computation, carried out using programs developed with the assistance of a large language model.</p>
+
+- slug: bmm-trace-rank-two
+  match: "2503.05259"
+  figure: bmm-trace-rank-two.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>The exceptional complex reflection groups of rank 2 are partitioned into three families. We construct explicit matrix models for the Hecke algebras associated to the maximal groups in the tetrahedral and octahedral family, and use them to verify the BMM symmetrising trace conjecture for all groups in these two families, providing evidence that a similar strategy might apply for the icosahedral family.</p>
+
+- slug: quiver-presentations-exceptional-type
+  match: "0810.2743"
+  figure: quiver-presentations-exceptional-type.png
+  figure_note: "From the arXiv version."
+  abstract: |
+    <p>The descent algebra of a finite Coxeter group \(W\) is a basic algebra, and as such it has a presentation as quiver with relations. In recent work, we have developed a combinatorial framework which allows us to systematically compute such a quiver presentation for a Coxeter group of a given type. In this article, we use that framework to determine quiver presentations for the descent algebras of the Coxeter groups of exceptional or non-crystallographic type, i.e., of type \(E_6\), \(E_7\), \(E_8\), \(F_4\), \(H_3\), \(H_4\) or \(I_2(m)\).</p>

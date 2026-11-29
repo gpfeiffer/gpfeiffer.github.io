@@ -438,3 +438,45 @@ footer {
         width: 150px;
     }
 }
+
+/* Publication pages */
+.paper h2 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+}
+
+.paper-authors {
+    color: var(--muted);
+    margin-top: -4px;
+}
+
+.paper-details {
+    font-size: 0.95rem;
+    max-width: none;
+}
+
+.abstract {
+    margin-top: 32px;
+}
+
+.paper-figure {
+    margin: 32px 0 0;
+}
+
+.paper-figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    padding: 16px;
+    background: #ffffff;   /* the figures are black on white, also in dark mode */
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.paper-figure figcaption {
+    color: var(--muted);
+    font-size: 0.875rem;
+    margin-top: 8px;
+}
