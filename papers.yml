@@ -1,6 +1,6 @@
 # Publication pages: one record per entry in publications.tex.
 # "match" is the DOI, arXiv id or a piece of the title that identifies the entry.
-# "figure" is an image in images/papers/; "abstract" is an HTML fragment
+# "figure" is an image in images/papers/; "downloads" are files in files/; "abstract" is an HTML fragment
 # (maths in \( \) for MathJax).
 
 - slug: characters-of-finite-coxeter-groups

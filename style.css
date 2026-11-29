@@ -527,3 +527,7 @@ footer {
         grid-column: 1;
     }
 }
+
+.paper-downloads {
+    font-size: 0.95rem;
+}
