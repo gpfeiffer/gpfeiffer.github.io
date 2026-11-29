@@ -5,6 +5,9 @@
 
 - slug: characters-of-finite-coxeter-groups
   match: "10.1093/oso/9780198502500.001.0001"
+  figure: characters-of-finite-coxeter-groups.png
+  figure_note: "Cover of the book (Oxford University Press)."
+  figure_alt: "Cover of the book: dark blue, with the title in a gold circle."
   abstract_heading: About the book
   abstract: |
     <p>Finite Coxeter groups and related structures arise naturally in several branches of mathematics, for example, the theory of Lie algebras and algebraic groups. The corresponding Iwahori-Hecke algebras are obtained by a certain deformation process. They have applications in the representation theory of groups of Lie type and the theory of knots and links. The aim of this book is to develop the theory of conjugacy classes and irreducible characters, both for finite Coxeter groups and the associated Iwahori-Hecke algebras. The topics range from classical results to more recent developments and are treated in a coherent and self-contained way. This is the first book which develops these subjects both from a theoretical and an algorithmic point of view in a systematic way. All types of finite Coxeter groups are covered.</p>
@@ -18,6 +21,8 @@
 
 - slug: young-natural-representations
   match: "2412.11223"
+  figure: young-natural-representations.png
+  figure_note: "Example 2.4.6, from the arXiv version."
   abstract: |
     <p>We provide an algorithmic framework for the computation of explicit representing matrices for all irreducible representations of a generalized symmetric group \(\Grin_n\), i.e., a wreath product of cyclic group of order \(r\) with the symmetric group \(\Symm_n\). The basic building block for this framework is the Specht matrix, a matrix with entries \(0\) and \(\pm1\), defined in terms of pairs of certain words. Combinatorial objects like Young diagrams and Young tableaus arise naturally from this setup. In the case \(r = 1\), we recover Young's natural representations of the symmetric group. For general \(r\), a suitable notion of pairs of \(r\)-words is used to extend the construction to generalized symmetric groups. Separately, for \(r = 2\), where \(\Grin_n\) is the Weyl group of type \(B_n\), a different construction is based on a notion of pairs of biwords.</p>
 
@@ -44,6 +49,8 @@
 
 - slug: maximal-order-abelian-subgroups
   match: "1601.07812"
+  figure: maximal-order-abelian-subgroups.png
+  figure_note: "Theorem 1.2, from the arXiv version."
   abstract: |
     <p>In this note we give a classification of the Maximal order Abelian subgroups of finite irreducible Coxeter groups. We also prove a Weyl group analogue of Cartan's theorem that all maximal tori in a connected compact Lie group are conjugate.</p>
 
@@ -173,6 +180,8 @@
 
 - slug: special-involutions
   match: "math/0406014"
+  figure: special-involutions.png
+  figure_note: "Theorem 2.3, from the arXiv version."
   abstract: |
     <p>The conjugacy classes of so-called special involutions parameterize the constituents of the action of a finite Coxeter group on the cohomology of the complement of its complexified hyperplane arrangement. In this note we give a short intrinsic characterisation of special involutions in terms of so-called bulky parabolic subgroups.</p>
 
@@ -218,6 +227,8 @@
 
 - slug: groups-and-actions-in-transformation-semigroups
   match: "10.1007/PL00004628"
+  figure: groups-and-actions-in-transformation-semigroups.png
+  figure_note: "Example 3.11, from the authors’ preprint."
   abstract: |
     <p>Let S be a transformation semigroup of degree n. To each element s in S we associate a permutation group G<sub>R</sub>(s) acting on the image of s, and we find a natural generating set for this group. It turns out that the R-class of s is a disjoint union of certain sets, each having size equal to the size of G<sub>R</sub>(s). As a consequence, we show that two R-classes containing elements with equal images have the same size, even if they do not belong to the same D-class. By a certain duality process we associate to s another permutation group G<sub>L</sub>(s) on the image of s, and prove analogous results for the L-class of S. Finally we prove that the Schützenberger group of the H-class of s is isomorphic to the intersection of G<sub>R</sub>(s) and G<sub>L</sub>(s). The results of this paper can also be applied in new algorithms for investigating transformation semigroups, which will be described in a forthcoming paper.</p>
 
@@ -237,16 +248,23 @@
 
 - slug: chevie
   match: "10.1007/BF01190329"
+  figure: chevie.png
+  figure_note: "The Dynkin diagrams and their numbering, from the authors’ preprint."
+  figure_alt: "Table of the Dynkin diagrams of types A, B, C, D, G2, F4, E6, E7, E8, I2(m), H3 and H4, with numbered nodes."
   abstract: |
     <p>CHEVIE is a computer algebra package which collects data and programs for the representation theory of finite groups of Lie type and associated structures. We explain the theoretical and conceptual background of the various parts of CHEVIE and we show the usage of the system by means of explicit examples. More precisely, we have sections on Weyl groups and Iwahori–Hecke algebras, generic character tables of series of finite groups of Lie type, and cyclotomic algebras.</p>
 
 - slug: young-characters
   match: "10.1006/jabr.1994.1243"
+  figure: young-characters.png
+  figure_note: "Young diagram and tableaux of shape [4,2,1], from the author’s preprint."
   abstract: |
     <p>In this note we investigate representations induced from subalgebras corresponding to parabolic subgroups of a finite Weyl group. This leads us to a formula for the <i>Young character</i> values on Coxeter basis elements of the associated Iwahori-Hecke algebra. In the second section we will derive from these the values of the irreducible characters on Coxeter basis elements of type \(A_n\). This enables us to give in a third section an elementary proof of a Murnaghan-Nakayama formula for the character table of Iwahori-Hecke Algebras of type \(A\) by means of the Littlewood-Richardson rule.</p>
 
 - slug: character-tables-of-weyl-groups
   match: "Character tables of"
+  figure: character-tables-of-weyl-groups.png
+  figure_note: "Beta sets as beads on strings: removing a 3-hook from [4,2,1]. From the author’s preprint."
   abstract: |
     <p>The character tables of symmetric groups were already known to Frobenius. Meanwhile many people have contributed to the representation theory of symmetric groups and related topics. A self contained overview of the theory is given in the book <i> Representation Theory of the Symmetric Group </i> by James and Kerber. We will use this book as a guideline for an implementation of the character tables of the series of Weyl groups of type A, B, and D and some related groups. We will also prove two theorems about character values of wreath products with symmetric groups and Weyl groups of type D. For the exceptional Weyl groups of type G2, F4, E6, E7 or E8 we will identify the characters as they are stored in the GAP library with their labels in Carter's book <i> Finite Groups of Lie Type: Conjugacy Classes and Complex Characters.</i></p>
 
@@ -255,6 +273,8 @@
 
 - slug: unipotent-characters-d4
   match: "10.1007/BF02567762"
+  figure: unipotent-characters-d4.png
+  figure_note: "The unipotent characters of D<sub>4</sub>(q), labelled by symbols; page 284 of the published version."
   abstract: |
     <p>Let q be an odd prime power and D<sub>4</sub>(q) be a finite Chevalley group with root system of type D<sub>4</sub>. In this paper we determine the values of the unipotent characters of D<sub>4</sub>(q), based on G.Lusztig's parametrization of characters and on the recent work of L.Lambe and B.Srinivasan on the Green functions for some classical groups. We emphazise the role of the computer algebra systems GAP and MAPLE for computations in the Weyl group and symbolic calculations with characters. The results will then be applied to answer some questions concerning the modular representation theory of D<sub>4</sub>(q). In particular, we show that the unique cuspidal unipotent character of D<sub>4</sub>(q) remains irreducible as l -modular Brauer character, for all primes l not dividing q.</p>
 
