@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Research — Götz Pfeiffer</title>
+
+    <style>
+        :root {
+            --background: #ffffff;
+            --text: #30343b;
+            --muted: #68717d;
+            --accent: #315b7d;
+            --border: #e5e8eb;
+            --content-width: 900px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: var(--content-width);
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        header {
+            padding: 65px 0 35px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: normal;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            margin-top: 8px;
+            color: var(--muted);
+            font-size: 1.05rem;
+        }
+
+        nav {
+            margin-top: 30px;
+            display: flex;
+            gap: 28px;
+            flex-wrap: wrap;
+            font-family: Arial, sans-serif;
+            font-size: 0.9rem;
+        }
+
+        nav a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 45px 0 70px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            font-weight: normal;
+            color: var(--accent);
+        }
+
+        p {
+            margin: 0 0 15px;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        .links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .links li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            padding: 22px 0 35px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding-top: 40px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            nav {
+                gap: 16px;
+            }
+
+            .container {
+                padding: 0 20px;
+            }
+        }
+
+        .intro {
+            margin-bottom: 45px;
+        }
+
+        .papers {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0;
+        }
+
+        .papers li {
+            margin-bottom: 8px;
+            padding-left: 1.2em;
+            text-indent: -1.2em;
+        }
+
+        .papers .who,
+        .papers .when {
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Götz Pfeiffer</h1>
+
+        <div class="subtitle">
+            Mathematics
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="publications.html">Publications</a>
+            <a href="research.html">Research</a>
+            <a href="teaching.html">Teaching</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <p>
+                My research is in algebra, representation theory and
+                combinatorics, with a strong computational component.
+                The main themes are listed below, each with a selection
+                of papers; the full list is on the
+                <a href="publications.html">publications</a> page.
+            </p>
+        </section>
+
+        <section>
+            <h2>Coxeter groups and Iwahori–Hecke algebras</h2>
+
+            <p>
+                The structure and character theory of finite Coxeter groups and their Iwahori–Hecke algebras: character values, conjugacy classes and minimal length elements, centralizers, reflection subgroups and normalizers of parabolic subgroups.
+            </p>
+
+            <ul class="papers">
+                <li>Characters of Finite Coxeter Groups and Iwahori–Hecke Algebras <span class="who">(with Meinolf Geck)</span> <span class="when">OUP 2000 (book)</span></li>
+                <li><a href="https://doi.org/10.1515/jgth-2025-0155">Parabolic Normalizers in Finite Coxeter Groups as Subdirect Products</a> <span class="who">(with J. Matthew Douglass and Gerhard Röhrle)</span> <span class="when">2026</span></li>
+                <li><a href="https://doi.org/10.1017/S0017089522000143">Maximal Order Abelian Subgroups of Coxeter Groups</a> <span class="who">(with John M. Burns)</span> <span class="when">2023</span></li>
+                <li><a href="https://doi.org/10.1080/00927872.2012.661005">On Reflection Subgroups of Finite Coxeter Groups</a> <span class="who">(with J. Matthew Douglass and Gerhard Röhrle)</span> <span class="when">2013</span></li>
+                <li><a href="https://doi.org/10.1515/JGT.2010.074">A Note on Element Centralizers in Finite Coxeter Groups</a> <span class="who">(with Matjaž Konvalinka and Claas Röver)</span> <span class="when">2011</span></li>
+                <li><a href="https://doi.org/10.1006/jabr.1999.8253">Minimal length elements in twisted conjugacy classes of finite Coxeter groups</a> <span class="who">(with Meinolf Geck and Sungsoon Kim)</span> <span class="when">2000</span></li>
+                <li><a href="https://doi.org/10.1006/aima.1993.1056">On the irreducible characters of Hecke algebras</a> <span class="who">(with Meinolf Geck)</span> <span class="when">1993</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Solomon’s descent algebra</h2>
+
+            <p>
+                The descent algebra of a finite Coxeter group, a subalgebra of its group algebra: its representation theory, quiver presentations, and modular versions.
+            </p>
+
+            <ul class="papers">
+                <li><a href="https://doi.org/10.1016/j.aim.2008.11.005">A Quiver Presentation for Solomon’s Descent Algebra</a> <span class="when">2009</span></li>
+                <li><a href="https://arxiv.org/abs/0810.2743">Quiver Presentations for Descent Algebras of Exceptional Type</a> <span class="when">preprint</span></li>
+                <li><a href="https://doi.org/10.1016/j.jalgebra.2013.02.027">On the Quiver Presentation of the Descent Algebra of the Symmetric Group</a> <span class="who">(with Marcus Bishop)</span> <span class="when">2013</span></li>
+                <li><a href="https://doi.org/10.1007/s00026-022-00589-0">On the Left Connected Subalgebra of the Descent Algebra of a Coxeter Group of Classical Type</a> <span class="who">(with L. Hellebrandt)</span> <span class="when">2023</span></li>
+                <li><a href="https://doi.org/10.1007/s10468-008-9090-9">Around Solomon’s Descent Algebras</a> <span class="who">(with C. Bonnafé)</span> <span class="when">2008</span></li>
+                <li><a href="https://doi.org/10.1023/A:1014413413572">The p-modular descent algebras</a> <span class="who">(with M. D. Atkinson and S. van Willigenburg)</span> <span class="when">2002</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Hyperplane arrangements</h2>
+
+            <p>
+                The cohomology of the complement of a reflection arrangement, viewed as a representation of the reflection group, and its connection with the descent algebra; invariants and semi-invariants; the Varchenko determinant.
+            </p>
+
+            <ul class="papers">
+                <li><a href="https://doi.org/10.1007/s00208-024-03044-y">Invariants and Semi-Invariants in the Cohomology of the Complement of a Reflection Arrangement</a> <span class="who">(with J. Matthew Douglass and Gerhard Röhrle)</span> <span class="when">2025</span></li>
+                <li><a href="https://doi.org/10.1016/j.jalgebra.2019.05.010">On the Invariants of the Cohomology of Complements of Coxeter arrangements</a> <span class="who">(with J. Matthew Douglass and Gerhard Röhrle)</span> <span class="when">2020</span></li>
+                <li><a href="https://doi.org/10.1515/jgth-2018-0009">The Varchenko Determinant of a Coxeter Arrangement</a> <span class="who">(with Hery Randriamaro)</span> <span class="when">2018</span></li>
+                <li><a href="https://doi.org/10.1090/S0002-9947-2014-06060-1">Cohomology of Coxeter Arrangements and Solomon’s Descent Algebra</a> <span class="who">(with J. Matthew Douglass and Gerhard Röhrle)</span> <span class="when">2014</span></li>
+                <li><a href="https://doi.org/10.1007/s10801-011-0301-9">An Inductive Approach to Coxeter Arrangements and Solomon’s Descent Algebra</a> <span class="who">(with J. Matthew Douglass and Gerhard Röhrle)</span> <span class="when">2012</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Complex reflection groups</h2>
+
+            <p>
+                Hecke algebras of complex reflection groups: the BMR freeness and BMM symmetrising trace conjectures, centers, and explicit representations.
+            </p>
+
+            <ul class="papers">
+                <li><a href="https://arxiv.org/abs/2611.21912">The BMM symmetrising trace conjecture for all exceptional complex reflection groups</a> <span class="who">(with Eirini Chavli, Maria Chlouveraki and Kostas Psaromiligkos)</span> <span class="when">preprint</span></li>
+                <li><a href="https://arxiv.org/abs/2503.05259">The BMM Symmetrising Trace Conjecture for Families of Complex Reflection Groups of Rank Two</a> <span class="who">(with Eirini Chavli)</span> <span class="when">preprint</span></li>
+                <li><a href="https://doi.org/10.1016/j.jalgebra.2025.10.019">Computing Young’s Natural Representations for Generalized Symmetric Groups</a> <span class="who">(with Koushik Paul)</span> <span class="when">2026</span></li>
+                <li><a href="https://doi.org/10.1007/s13366-023-00690-2">Centers of Hecke Algebras of Complex Reflection Groups</a> <span class="who">(with Eirini Chavli)</span> <span class="when">2024</span></li>
+                <li><a href="https://doi.org/10.1090/mcom/3142">The BMR Freeness Conjecture for the 2-Reflection Groups</a> <span class="who">(with Ivan Marin)</span> <span class="when">2017</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Tables of marks and Burnside rings</h2>
+
+            <p>
+                The table of marks of a finite group, which records its subgroup lattice up to conjugacy and describes its Burnside ring: methods for computing it, for extensions and direct products, and applications.
+            </p>
+
+            <ul class="papers">
+                <li><a href="https://doi.org/10.1016/j.jalgebra.2017.12.019">On the Table of Marks of a Direct Product of Finite Groups</a> <span class="who">(with Brendan Masterson)</span> <span class="when">2018</span></li>
+                <li>Integer Sequences Realized by the Subgroup Pattern of the Symmetric Group <span class="who">(with Liam Naughton)</span> <span class="when">2013</span></li>
+                <li><a href="https://doi.org/10.1090/S0025-5718-2012-02600-7">Computing the Table of Marks of a Cyclic Extension</a> <span class="who">(with Liam Naughton)</span> <span class="when">2012</span></li>
+                <li><a href="https://doi.org/10.1017/CBO9780511721212.015">An algorithm for the unit group of the Burnside ring of a finite group</a> <span class="who">(with Robert Boltje)</span> <span class="when">2007</span></li>
+                <li><a href="https://doi.org/10.1080/10586458.1997.10504613">The Subgroups of M24 or How to Compute the Table of Marks of a Finite Group</a> <span class="when">1997</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Computational algebra</h2>
+
+            <p>
+                Algorithms and software for groups, semigroups and their representations. I am one of the authors of CHEVIE, a system for computing with generic character tables of finite groups of Lie type, Coxeter groups and Iwahori–Hecke algebras.
+            </p>
+
+            <ul class="papers">
+                <li><a href="https://doi.org/10.1007/s002000050027">CHEVIE — A System for Computing and Processing Generic Character Tables</a> <span class="who">(with Meinolf Geck, Gerhard Hiß, Frank Lübeck and Gunter Malle)</span> <span class="when">1996</span></li>
+                <li><a href="https://doi.org/10.1016/j.jsc.2016.09.001">On the Complexity of Multiplication in the Iwahori–Hecke Algebra of the Symmetric Group</a> <span class="who">(with Alice C. Niemeyer and Cheryl E. Praeger)</span> <span class="when">2017</span></li>
+                <li><a href="https://doi.org/10.1006/jsco.2000.0406">Computing Transformation Semigroups</a> <span class="who">(with S. A. Linton, E. F. Robertson and N. Ruškuc)</span> <span class="when">2002</span></li>
+                <li><a href="https://doi.org/10.1006/jsco.1998.0217">Finding Possible Permutation Characters</a> <span class="who">(with Thomas Breuer)</span> <span class="when">1998</span></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        © Götz Pfeiffer
+    </footer>
+
+</div>
+
+</body>
+</html>
