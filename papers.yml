@@ -270,6 +270,8 @@
 
 - slug: irreducible-characters-of-hecke-algebras
   match: "10.1006/aima.1993.1056"
+  figure: irreducible-characters-of-hecke-algebras.png
+  figure_note: "The Dynkin diagrams of classical type and the elements s′<sub>i</sub>, from the authors’ preprint."
 
 - slug: unipotent-characters-d4
   match: "10.1007/BF02567762"
