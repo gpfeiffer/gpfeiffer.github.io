@@ -588,3 +588,9 @@ h1 a {
 h1 a:hover {
     color: var(--accent);
 }
+
+.publications-pdf {
+    margin: -12px 0 28px;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
