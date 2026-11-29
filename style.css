@@ -578,3 +578,13 @@ footer {
 .talks details p {
     margin: 8px 0 0;
 }
+
+/* The name in the masthead links home */
+h1 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1 a:hover {
+    color: var(--accent);
+}
