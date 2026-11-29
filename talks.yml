@@ -1,0 +1,226 @@
+# Selected talks, newest first.  build_talks.py turns this into talks.html.
+#
+#   file:     slides in talks/ (the handout version)
+#   date:     ISO date; `day: false` shows only month and year
+#   with:     co-authors of the underlying work (optional)
+#   papers:   slugs from papers.yml; each links to papers/<slug>.html
+#   abstract: HTML fragment; maths in \( \) is typeset by MathJax
+
+- file: bonn26.pdf
+  date: 2026-05-15
+  title: Orthogonality as Graph, with an Application to Finite Coxeter Groups
+  event: Oberseminar Darstellungstheorie
+  place: Universität Bonn
+  with: J. Matthew Douglass and Gerhard Röhrle
+  papers: [parabolic-normalizers]
+  abstract: |
+    <p>The common neighborhood of a set of nodes in a simple graph is a
+    Galois connection with associated closure operation on the power set
+    of the node set. An application of this concept to root systems
+    yields a new Galois connection on the (conjugacy classes of) parabolic
+    subgroups of a finite Coxeter group which we have used to refine
+    Howlett’s description of the normalizers of its parabolic subgroups.</p>
+
+- file: maynooth25.pdf
+  date: 2025-08-28
+  title: Reflection Groups in the Light of Formal Concept Analysis
+  event: IMS Meeting 2025
+  place: Maynooth University
+  with: J. Matthew Douglass and Gerhard Röhrle
+  papers: [parabolic-normalizers]
+  abstract: |
+    <p>Formal Concept Analysis (FCA) is a branch of applied lattice theory,
+    concerned with the study of concept hierarchies derived from
+    collections of objects and their attributes. Introduced by R. Wille
+    in the 1980s, FCA now has found applications in machine learning and
+    related fields. An application of FCA to hyperplane arrangements
+    yields a new Galois connection on the (conjugacy classes of) parabolic
+    subgroups of a finite reflection group. Combined with methods from
+    Serre’s recent work on involution centralizers, we obtain a refinement
+    of Howlett’s description of the normalizers of parabolic subgroups of
+    a finite Coxeter group.</p>
+
+- file: prato23.pdf
+  date: 2023-01-10
+  day: false
+  title: Parabolic Normalizers as Subdirect Products
+  event: Lie Theory in Prato
+  place: Italy
+  with: J. Matthew Douglass and Gerhard Röhrle
+  papers: [parabolic-normalizers]
+  abstract: |
+    <p>Motivated by Serre’s recent discussion of involution centralizers
+    in finite Coxeter groups, we review and refine the description of
+    normalizers of parabolic subgroups.</p>
+
+- file: tucson22.pdf
+  date: 2022-03-29
+  title: Falling Powers and the Algebra of Descents
+  event: Algebra and Number Theory Seminar
+  place: University of Arizona, Tucson
+  with: Linus Hellebrandt
+  papers: [left-connected-subalgebra]
+  abstract: |
+    <p>A finite Coxeter group of classical type A, B or D contains a chain of
+    subgroups of the same type. We show that intersections of conjugates
+    of these subgroups are again of the same type, and make precise in
+    which sense and to what extent this property is exclusive to the
+    classical types of Coxeter groups. As the main tool for the proof we
+    use Solomon’s descent algebra. Using Stirling numbers, we express
+    certain basis elements of the descent algebra as polynomials and
+    derive explicit multiplication formulas for a commutative subalgebra
+    of the descent algebra.</p>
+
+- file: hannover19.pdf
+  date: 2019-09-24
+  title: On Computations in the Orlik–Solomon Algebra of a Reflection Arrangement
+  event: Seminar talk
+  place: Leibniz Universität Hannover
+  with: J. Matthew Douglass and Gerhard Röhrle
+  papers: [invariants-of-coxeter-arrangements]
+  abstract: |
+    <p>The Orlik–Solomon algebra of a hyperplane arrangement is a quotient of
+    the exterior algebra of the hyperplanes. In the case of an
+    arrangement whose hyperplanes are the reflecting hyperplanes of the
+    reflections of a finite Coxeter group \(W\), the Orlik–Solomon algebra
+    \(A(W)\) is a module for \(W\) of dimension \(|W|\). In this talk, I will
+    discuss data structures and algorithms for efficient computations in
+    this module. As an application, an explicit basis for the space of
+    \(W\)-invariants of \(A(W)\) can be determined for all the exceptional
+    types of irreducible finite Coxeter groups \(W\), thereby settling the
+    remaining cases of a conjecture of Felder and Veselov.</p>
+
+- file: cork18.pdf
+  date: 2018-12-14
+  title: Burnside Algebras of Finite Groups
+  event: IMS Invited Lecture
+  place: University College Cork
+  papers: [table-of-marks-direct-product]
+  abstract: |
+    <p>Several rings arise from the representation theory of a given finite
+    group \(G\). The representation ring \(R(G)\) is the Grothendieck ring of the
+    category of finite-dimensional complex \(G\)-representations, with
+    addition coming from direct sums and multiplication from tensor
+    products of \(G\)-modules. Its structure is succinctly described by the
+    character table of \(G\). Quite similarly, the Burnside ring \(B(G)\) is the
+    Grothendieck ring of the category of finite permutation
+    representations of \(G\), with disjoint union and direct product of \(G\)-sets
+    as sum and product, respectively. Its structure is described by a
+    square matrix of integers, called the table of marks of \(G\).</p>
+    <p>The double Burnside ring \(B(G, G)\) arises in the context of finite
+    bisets, i.e., sets being acted upon by two groups. In contrast to the
+    rational Burnside algebra \(\mathbb{Q}B(G)\), the rational double Burnside
+    algebra \(\mathbb{Q}B(G, G)\) is neither commutative nor semisimple, in general.
+    In fact, little is known about the structure of that algebra.</p>
+    <p>In this talk I’ll use a description of the double Burnside ring of \(G\)
+    to motivate the construction of a relatively small faithful matrix
+    representation of the rational double Burnside algebra of \(G\), which can
+    serve as the basis for further study of this interesting object. The
+    construction uses only elementary methods and should be accessible
+    with a basic knowledge of classical algebra.</p>
+
+- file: stuttgart18.pdf
+  date: 2018-07-05
+  day: false
+  title: Bisets and the Double Burnside Algebra of a Finite Group
+  event: Computational Lie Theory
+  place: Universität Stuttgart
+  with: Sejong Park
+  papers: [table-of-marks-direct-product]
+  abstract: |
+    <p>The double Burnside group \(B(G, H)\) of two finite groups \(G, H\) is the
+    Grothendieck group of the category of finite \((G, H)\)-bisets. Certain
+    bisets encode relationships between the representation theories of \(G\)
+    and \(H\). Bouc’s biset category provides a framework for studying such
+    relationships, it has finite groups as objects, and \(B(G, H)\) as
+    morphisms between \(G\) and \(H\), with composition induced by the tensor
+    product of bisets. The endomorphism ring \(B(G, G)\) is called the
+    double Burnside ring of \(G\). In contrast to the (ordinary) Burnside
+    ring \(B(G)\), the double Burnside ring \(B(G, G)\) of a nontrivial group
+    \(G\) is not commutative. In general, little more is known about the
+    structure of \(B(G, G)\).</p>
+    <p>In the talk I’ll describe a relatively small faithful matrix
+    representation of the rational double Burnside algebra \(\mathbb{Q}B(G, G)\)
+    for certain finite groups \(G\), based on a recent decomposition of
+    the table of marks of the direct product \(G \times G\), exhibiting the
+    cellular structure of the algebra \(\mathbb{Q}B(G, G)\).</p>
+
+- file: pint19.pdf
+  date: 2019-05-22
+  title: Symmetries in Music
+  event: Pint of Science
+  place: Galway
+  note: A talk for a general audience.
+
+- file: birmingham17.pdf
+  date: 2017-08-01
+  day: false
+  title: Bisets, the Double Burnside Ring, and the Subgroups of a Direct Product
+  event: Groups St Andrews 2017
+  place: University of Birmingham
+  papers: [table-of-marks-direct-product]
+
+- file: ow2016.pdf
+  date: 2016-08-01
+  day: false
+  title: Computing the Double Burnside Ring of a Finite Group
+  event: Workshop at the Mathematisches Forschungsinstitut
+  place: Oberwolfach
+  with: Brendan Masterson and Sejong Park
+  papers: [table-of-marks-direct-product]
+
+- file: stuttgart16.pdf
+  date: 2016-02-18
+  title: Proving the Broué–Malle–Rouquier Freeness Conjecture for Complex 2-Reflection Groups
+  event: Seminar talk
+  place: Universität Stuttgart
+  with: Ivan Marin
+  papers: [bmr-freeness-conjecture]
+
+- file: galway15.pdf
+  date: 2015-06-01
+  day: false
+  title: On the Complexity of Multiplication in the Hecke Algebra
+  event: Groups in Galway 2015
+  place: NUI Galway
+  with: Alice Niemeyer and Cheryl Praeger
+  papers: [complexity-of-hecke-multiplication]
+  abstract: |
+    <p>The Iwahori–Hecke algebra \(H\) of a finite Coxeter group \(W\) is an
+    algebra with a basis in bijection to the elements of the group \(W\),
+    and a multiplication that is determined by deforming the
+    multiplication in \(W\). For the case where \(W\) is a symmetric group, I
+    will discuss the complexity of multiplication in the Iwahori–Hecke
+    algebra \(H\) when the elements of \(H\) are represented by simple
+    coefficient lists, and how this complexity can be drastically improved
+    when the combinatorics of the symmetric group is used to represent
+    elements of \(H\) as nested lists.</p>
+
+- file: jena15.pdf
+  date: 2015-02-19
+  day: false
+  title: Enumerating Cyclotomic Hecke Algebras
+  event: CoGrAl 2015
+  place: Friedrich-Schiller-Universität Jena
+  papers: [bmr-freeness-conjecture]
+  abstract: |
+    <p>Finite Coxeter groups are particularly well behaved under enumeration
+    of the cosets of parabolic subgroups, and the same could almost be
+    said for finite complex reflection groups. A cyclotomic Hecke algebra
+    is a deformation of the group algebra of a complex reflection group
+    that plays an important role in the representation theory of finite
+    groups of Lie type. I will present a linear variant of the
+    Todd–Coxeter coset enumeration algorithm for the cyclotomic Hecke
+    algebras of certain complex reflection groups. The enumerations of
+    such algebras over a parabolic subalgebra establish previously unknown
+    cases of the Broué–Malle–Rouquier Freeness Conjecture, which claims
+    that a cyclotomic Hecke algebra, like the Iwahori–Hecke algebra of a
+    finite Coxeter group, has a basis in bijection to the elements of the
+    group.</p>
+
+- file: cambrid09.pdf
+  date: 2009-05-07
+  title: Quiver Presentations of Descent Algebras of Finite Coxeter Groups
+  event: Isaac Newton Institute
+  place: Cambridge
+  papers: [quiver-presentation-descent-algebra, quiver-presentations-exceptional-type]
