@@ -480,3 +480,50 @@ footer {
     font-size: 0.875rem;
     margin-top: 8px;
 }
+
+.paper-nav {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 32px;
+    font-weight: 400;
+}
+
+.paper-nav a {
+    display: block;
+    padding: 0;
+    border: 0;
+    color: var(--fg);
+}
+
+.paper-nav a:hover .name {
+    color: var(--accent);
+}
+
+.paper-nav .next {
+    grid-column: 2;
+    text-align: right;
+}
+
+.paper-nav .dir {
+    display: block;
+    color: var(--muted);
+    font-size: 0.8rem;
+    margin-bottom: 2px;
+}
+
+.paper-nav .name {
+    font-weight: 500;
+}
+
+@media (max-width: 600px) {
+    .paper-nav {
+        grid-template-columns: 1fr;
+    }
+
+    .paper-nav .next {
+        grid-column: 1;
+    }
+}
