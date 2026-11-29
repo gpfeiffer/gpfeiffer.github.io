@@ -1,1 +1,4 @@
 old/
+# Private: MathSciNet export of citing articles
+citing*.bib
+citing*.md
