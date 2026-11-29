@@ -1,0 +1,423 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[11pt,a4paper]{amsart}
+
+\usepackage[colorlinks=true]{hyperref}
+\usepackage[margin=1in,includeheadfoot]{geometry}
+\usepackage{parskip}
+
+\renewcommand{\baselinestretch}{1.143}
+%\parskip0pt
+
+\newcounter{save}
+\newcommand{\saveenumi}{\setcounter{save}{\theenumi}}
+\newcommand{\loadenumi}{\setcounter{enumi}{\thesave}}
+
+\let\MR\relax
+%%  WARNING: this macro behaves oddly with 99 MR codes.
+%%  that's why they are prefixed by \relax in the following list.
+\newcommand{\MR}[2]{MR \href{https://mathscinet.ams.org/mathscinet-getitem?mr=#1}{#1}\ifx #2\relax \else\ (#2)\fi}
+
+\newcommand{\Zbl}[1]{Zbl \href{https://zbmath.org/?q=an:#1}{#1}}
+
+\newcommand{\doi}[1]{doi:\href{https://doi.org/#1}{#1}}
+
+\newcommand{\arxiv}[1]{arXiv:\href{https://arxiv.org/abs/#1}{#1}}
+
+\newcommand{\owp}[2]{OWP \href{https://doi.org/10.14760/OWP-#1-#2}{#1-#2}}
+
+\newcommand{\preprint}[2]{Preprint \href{http://www.maths.nuigalway.ie/research/Preprints/#1/IRL-GLWY-#1-#2.shtml}{IRL-GLWY-#1-#2}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\title{List of Publications}
+\author{G\"otz Pfeiffer}
+\date{\today}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+ \maketitle
+
+\emergencystretch1in
+
+\renewcommand{\labelenumi}{\arabic{enumi}.}
+
+\newcommand\me{\textbf{G. Pfeiffer}}
+\newcommand\mee{\textbf{G\"otz Pfeiffer}}
+
+
+{\bf Book.}
+\begin{enumerate}
+\item
+ (with Meinolf Geck)\\
+\emph{Characters of Finite Coxeter Groups and
+    Iwahori--Hecke Algebras}.\\
+  London Mathematical Society Monographs, New
+  Series {\bf 21}. Oxford University Press, 2000. xvi+446 pp. ISBN:
+  0-19-850250-8. \doi{10.1093/oso/9780198502500.001.0001}.\\
+  \MR{1778802}{2002k:20017}.
+  \Zbl{0996.20004}.
+\saveenumi
+\end{enumerate}
+
+\bigskip
+{\bf Articles.}
+\begin{enumerate}
+\loadenumi
+\item (with J.~Matthew Douglass and Gerhard Röhrle) \\
+  {Parabolic Normalizers in Finite Coxeter Groups as Subdirect Products.}\\
+  \emph{J. Group Theory} \textbf{29} (2026), no.~5, 1135--1171.
+  \doi{10.1515/jgth-2025-0155}.\\
+  \MR{5124081}{}.
+  \Zbl{08251036}.
+  \owp{2025}{10}. \arxiv{2509.15850}.
+\item (with Koushik Paul) \\
+{Computing Young's Natural Representations for Generalized Symmetric Groups}.\\
+\emph{J. Algebra} \textbf{703} (2026), 279--303.
+\doi{10.1016/j.jalgebra.2025.10.019}.\\
+\MR{5080951}{}.
+\Zbl{08222131}.
+\arxiv{2412.11223}.
+\item (with J. Matthew Douglass and Gerhard R\"ohrle) \\
+  {Invariants and Semi-Invariants in the Cohomology of the Complement of a Reflection Arrangement}.\\
+  \emph{Math. Ann.} \textbf{392} (2025), 2803--2851.
+  \doi{10.1007/s00208-024-03044-y}.
+  \\
+  \MR{4906334}{}.
+  \Zbl{1580.20048}.
+  \arxiv{2009.12847}.
+\item (with E. Chavli)\\
+  {Centers of Hecke Algebras of Complex Reflection Groups}.\\
+  \emph{Beitr. Algebra Geom.} \textbf{65} (2024), no.~2, 319--336.
+  \doi{10.1007/s13366-023-00690-2}.\\
+  \MR{4740672}{}.
+  \Zbl{1546.20002}.
+  \arxiv{2112.10853}
+\item (with L. Hellebrandt)\\
+  {On the Left Connected Subalgebra of the Descent Algebra of a Coxeter Group of Classical Type}.\\
+  \emph{Ann. Comb.} \textbf{27} (2023), no.~3, 693--706.
+  \doi{10.1007/s00026-022-00589-0}.\\
+  \MR{4633761}{}.
+  \Zbl{1526.20056}.
+  \arxiv{2109.01473}
+\item (with John M. Burns) \\
+  {Maximal Order Abelian Subgroups of Coxeter Groups}. \\
+  \emph{Glasg. Math. J.} \textbf{65} (2023), Issue~1, 114--120.
+  \doi{10.1017/S0017089522000143}.\\
+  \MR{4518765}{}.
+  \Zbl{1516.20080}.
+  \arxiv{1601.07812}.
+\item (with J. Matthew Douglass and Gerhard R\"ohrle) \\
+  {On the Invariants of the Cohomology of Complements of Coxeter arrangements}. \\
+  \emph{J. Algebra} \textbf{558} (2020) 336--349.
+  \doi{10.1016/j.jalgebra.2019.05.010}.\\
+  \MR{4102118}{}.
+  \Zbl{1455.20003}.
+  \owp{2018}{21}.
+  \arxiv{1810.02563}.
+\item (with Hery Randriamaro)\\
+{The Varchenko Determinant of a Coxeter Arrangement}. \\
+\emph{J. Group Theory} \textbf{21} (2018), 651--665.
+\doi{10.1515/jgth-2018-0009}. \\
+\MR{3819545}{}.
+\Zbl{1403.20054}.
+\owp{2017}{33}.
+\arxiv{1711.01146}.
+\item (with Brendan Masterson) \\
+{On the Table of Marks of a Direct Product of Finite Groups}. \\
+\emph{J. Algebra} \textbf{499} (2018), 610--644.
+\doi{10.1016/j.jalgebra.2017.12.019}.\\
+\MR{3758519}{}.
+\Zbl{1415.20007}.
+\arxiv{1704.03433}.
+\item (with Alice C. Niemeyer and Cheryl E. Praeger) \\
+{On the Complexity of Multiplication in the Iwahori--Hecke Algebra of the Symmetric Group}.\\
+\emph{J. Symb. Comp.} \textbf{80} (2017), part~3, 817--832.
+\doi{10.1016/j.jsc.2016.09.001}.\\
+\MR{3574535}{}.
+\Zbl{1486.68258}.
+\arxiv{1512.05319}.
+\item (with Ivan Marin) \\
+{The BMR Freeness Conjecture for the 2-Reflection Groups}.\\
+\emph{Math.~Comp.} \textbf{86} (2017), no.~306, 2005--2023.
+\doi{10.1090/mcom/3142}.\\
+\MR{3626546}{}.
+\Zbl{1419.20003}.
+\arxiv{1411.4760}.
+\item (with Marcus Bishop, J. Matthew Douglass and Gerhard R\"ohrle)\\
+  Computations for Coxeter arrangements and Solomon's descent algebra III: Groups of rank seven and eight.\\
+  \emph{J.~Algebra} \textbf{423} (2015), 1213--1232.
+  \doi{10.1016/j.jalgebra.2014.10.025}.\\
+  \MR{3283755}{}.
+  \Zbl{1306.20004}.
+  \arxiv{1403.6227}.
+\item
+(with J. Matthew Douglass and Gerhard R\"ohrle)\\
+{Cohomology of Coxeter Arrangements and Solomon's Descent Algebra}.\\
+\emph{Trans.\ Amer.\ Math.\ Soc.} \textbf{366} (2014), no.~10, 5379--5407.
+\doi{10.1090/S0002-9947-2014-06060-1}.\\
+\MR{3240927}{}.
+\Zbl{1343.20005}.
+  \owp{2011}{03}.
+\arxiv{1101.2075}.
+\item
+(with J. Matthew Douglass and Gerhard R\"ohrle)\\
+{On Reflection Subgroups of Finite Coxeter Groups}.\\
+\emph{Comm.~Algebra} \textbf{41} (2013), no.~7, 2574--2592.
+\doi{10.1080/00927872.2012.661005}.\\
+\MR{3169410}{}.
+\Zbl{1282.20040}.
+\owp{2011}{06}.
+\arxiv{1101.5893}.
+\item
+(with Liam Naughton)\\
+Integer Sequences Realized by the Subgroup Pattern of the Symmetric Group.\\
+  \emph{J.\ Integer Seq.}\
+  \textbf{16} (2013), no. 5, Article \href{https://cs.uwaterloo.ca/journals/JIS/VOL16/Naughton/naughton2.html}{13.5.8}, 23 pages.\\
+\MR{3065337}{}.
+\Zbl{1288.20002}.
+\arxiv{1211.1911}.
+\item
+(with Marcus Bishop)\\
+On the Quiver Presentation of the Descent Algebra of the Symmetric Group.\\
+\emph{J. Algebra} \textbf{383} (2013), 212--231.
+\doi{10.1016/j.jalgebra.2013.02.027}.\\
+\MR{3037976}{}.
+\Zbl{1291.20003}.
+%\preprint{2012}{001}.
+\arxiv{1206.0327}.
+\item
+(with Marcus Bishop, J. Matthew Douglass and Gerhard R\"ohrle)\\
+{Computations for Coxeter arrangements and Solomon's descent algebra II:
+  Groups of rank five and six}.\\
+\emph{J. Algebra} \textbf{377} (2013), 320--332.
+\doi{10.1016/j.jalgebra.2012.11.047}.\\
+\MR{3008911}{}.
+\Zbl{1277.20007}.
+\arxiv{1201.4775}.
+\item
+(with Marcus Bishop, J. Matthew Douglass and Gerhard R\"ohrle)\\
+{Computations for Coxeter arrangements and Solomon's descent algebra:
+  Groups of rank three and four}.\\
+\emph{J.\ Symbolic Comput.} \textbf{50} (2013), 139--158.
+\doi{10.1016/j.jsc.2012.06.001}.\\
+\MR{2996872}{}.
+\Zbl{1257.20004}.
+%\preprint{2011}{006}.
+\arxiv{1110.0120}.
+\item
+(with Liam Naughton)\\
+{Computing the Table of Marks of a Cyclic Extension}.\\
+\emph{Math.~Comp.} \textbf{81} (2012), no.~280, 2419--2438.
+\doi{10.1090/S0025-5718-2012-02600-7}.\\
+\MR{2945164}{}.
+\Zbl{1282.20015}.
+%\preprint{2011}{004}.
+\arxiv{1105.4064}.
+\item
+(with J. Matthew Douglass and Gerhard R\"ohrle)\\
+{An Inductive Approach to Coxeter Arrangements and Solomon's Descent Algebra}.\\
+\emph{J. Algebraic Combin.} \textbf{35} (2012), no.~2, 215--235.
+\doi{10.1007/s10801-011-0301-9}.\\
+\MR{2886288}{2012m:05431}.
+\Zbl{1248.20006}.
+\owp{2011}{16}.
+\arxiv{1104.0551}.
+\item
+(with Matja\v{z} Konvalinka and Class R\"over)\\
+  {A Note on Element Centralizers in Finite Coxeter Groups.} \\
+  \emph{J. Group Theory} \textbf{14} (2011), no.~5, 727--745.
+  \doi{10.1515/JGT.2010.074}.\\
+  \MR{2831968}{2012j:20125}.
+  \Zbl{1245.20045}.
+%\preprint{2010}{001}.
+\arxiv{1005.1186}.
+\item
+{A Quiver Presentation for Solomon's Descent Algebra.}\\
+  \emph{Adv. Math.} \textbf{220} (2009), no.~5, 1428--1465.
+  \doi{10.1016/j.aim.2008.11.005}.\\
+  \MR{2493617}{2010b:16028}.
+  \Zbl{1203.20004}.
+%\preprint{2007}{001}.
+\arxiv{0709.3914}.
+\item
+(with C. Bonnaf\'e)\\
+{Around Solomon's Descent Algebras.}\\
+  \emph{Algebr.\ Represent.\ Theory} \textbf{11} (2008), no.~6, 577--602.
+  \doi{10.1007/s10468-008-9090-9}.\\
+  \MR{2453230}{2010d:20046}.
+  \Zbl{1193.20046}.
+%\preprint{2006}{001}.
+  \arxiv{math/0601317}.
+\item
+(with Robert Boltje)\\
+{An algorithm for the unit group of the
+    Burnside ring of a finite group}.\\
+ In: C.~M.\ Campbell, M.~R.\ Quick, E.~F.\
+  Robertson and G.~C.\ Smith (eds.), \emph{Groups St Andrews 2005 Volume 1},
+  LMS Lecture Note Series 339, Cambridge University Press 2007, pp. 230--236.
+  \doi{10.1017/CBO9780511721212.015}.\\
+  \MR{2328162}{2008k:19001}.
+  \Zbl{1111.19001}.
+%\preprint{2005}{001}.
+  \arxiv{0808.1232}.
+\item
+(with  Gerhard R\"ohrle)\\
+ {Special Involutions and Bulky Parabolic Subgroups in Finite Coxeter Groups}.\\
+  \emph{J.\ Aust.\  Math.\ Soc.}\
+  \textbf{79} (2005), no.~1, 141--147.
+  \doi{10.1017/S1446788700009381}.\\
+  \MR{2161180}{2006d:20068}.
+  \Zbl{1078.20042}.
+  \arxiv{math/0406014}.
+\item
+{Counting Transitive Relations}.\\
+  \emph{J.\ Integer Seq.}\
+  \textbf{7} (2004), no. 3, Article \href{https://cs.uwaterloo.ca/journals/JIS/VOL7/Pfeiffer/pfeiffer6.html}{04.3.2}, 11 pages.\\
+  \MR{2085342}{2005b:06008}.
+  \Zbl{1071.06003}.
+\item
+(with Gerhard R\"ohrle)\\
+{Distributive coset graphs of finite
+    Coxeter groups}.\\
+ \emph{J.\ Group Theory} \textbf{6} (2003), no.~3, 311--320.
+  \doi{10.1515/jgth.2003.021}.\\
+  \MR{1983369}{2004d:20043}.
+  \Zbl{1062.20045}.
+\item (with M.~D.\  Atkinson and S.~v.~Willigenburg)\\
+{The $p$-modular descent algebras}.\\
+  \emph{Algebr.\  Represent.\ Theory} \textbf{5} (2002), no.~1, 101--113.
+  \doi{10.1023/A:1014413413572}.\\
+  \MR{1890595}{2003f:20058}.
+  \Zbl{1087.20031}.
+  \arxiv{0706.2908}.
+\item (with S.  A. Linton, E. F.  Robertson, and N.  Ru\v{s}kuc)\\
+{Computing Transformation Semigroups}.\\
+  \emph{J.\ Symbolic Comput.} \textbf{33}
+  (2002), no.~2, 145--162.
+  \doi{10.1006/jsco.2000.0406}.\\
+  \MR{1879378}{2002k:20112}.
+  \Zbl{1002.20043}.
+\item (with Meinolf  Geck and Sungsoon  Kim)\\
+{Minimal length
+    elements  in  twisted  conjugacy  classes  of  finite  Coxeter  groups}.\\
+  \emph{J.~Algebra} \textbf{229} (2000), no.~2, 570--600.
+  \doi{10.1006/jabr.1999.8253}.\\
+  \MR{1769289}{2001h:20049}.
+  \Zbl{1042.20026}.
+\item (with Thomas Breuer)\\
+{Finding Possible Permutation Characters}.\\
+  \emph{J.\  Symbolic Comput.}\  \textbf{26} (1998), no.~3, 343--354.
+  \doi{10.1006/jsco.1998.0217}.\\
+  \MR{1633876}{\relax99e:20005}.
+  \Zbl{0921.20013}.
+\item
+(with S.~A.\ Linton, E.~F.\  Robertson, and N.\  Ru\v{s}kuc)\\
+{Groups and Actions in  Transformation Semigroups}.\\
+\emph{Math.\ Z.}\ \textbf{228}  (1998), no.~3, 435--450.
+  \doi{10.1007/PL00004628}.\\
+  \MR{1637855}{\relax99e:20078}.
+  \Zbl{0902.20028}.
+\item
+ {The Subgroups of $M_{24}$ or  How to Compute the
+    Table of  Marks of a Finite Group}.\\
+   \emph{Experiment.\ Math.}
+  \textbf{6}
+  (1997), no.~3, \href{https://projecteuclid.org/euclid.em/1047920424}{247--270}.
+  \doi{10.1080/10586458.1997.10504613}\\
+  \MR{1481593}{98h:20032}.
+  \Zbl{0895.20017}.
+\item
+{Character  Values of Iwahori--Hecke  Algebras of
+    Type $B$}.\\
+  In: Marc Cabanes (Ed.)  {\em Finite Reductive Groups, Related
+    Structures  and  Representations ({L}uminy, 1994)},  Progr.\  Math.\  {\bf  141},
+  Birkh\"auser, Boston 1997, pp. 333--360. \doi{10.1007/978-1-4612-4124-9_13}.\\
+  \MR{1429879}{98a:20008}.
+  \Zbl{0876.20011}.
+\item
+(with Meinolf Geck, Gerhard Hi\ss, Frank L\"ubeck,and Gunter Malle)\\
+  {CHEVIE - A System for Computing and Processing Generic Character
+    Tables}.\\
+  \emph{Appl.\ Algebra Engrg.\ Comm.\ Comput.}\ \textbf{7} (1996),
+  no.~3, 175--210.
+  \doi{10.1007/BF01190329}.\\
+  \MR{1486215}{\relax99m:20017}.
+  \Zbl{0847.20006}.
+\item
+{Young characters on {C}oxeter  basis elements of
+    {I}wahori--{H}ecke  algebras and a  {M}urnaghan--{N}akayama formula}.\\
+  \emph{J.\  Algebra} {\bf 168} (1994), no.~2, 525--535.
+  \doi{10.1006/jabr.1994.1243}.\\
+  \MR{1292779}{95g:20012}.
+  \Zbl{0834.20013}.
+\item
+{Character tables of {W}eyl groups in {GAP}}.\\
+  \emph{Bayreuth.\ Math.\ Schr.}\ {\bf 47} (1994), 165--222.\\
+  \MR{1285208}{95d:20027}.
+  \Zbl{0830.20023}.
+\item (with Meinolf Geck)\\
+{On the irreducible characters of {H}ecke algebras}.\\
+ \emph{Adv. Math.}  {\bf 102} (1993), no.~1, 79--94.
+  \doi{10.1006/aima.1993.1056}.\\
+  \MR{1250466}{94m:20018}.
+  \Zbl{0816.20034}.
+\item (with Meinolf Geck)\\
+{Unipotent characters of the
+    Chevalley groups ${D}_4(q)$, $q$ odd}.\\
+  \emph{Manuscripta Math.}  {\bf 76}
+  (1992), no.~3-4, 281--304.
+  \doi{10.1007/BF02567762}.\\
+  \MR{1185021}{93j:20035}.
+  \Zbl{0813.20016}.
+\saveenumi
+\end{enumerate}
+
+\bigskip
+%\clearpage
+{\bf Theses.}
+\begin{enumerate}
+\loadenumi
+\item
+{\em Charakterwerte von Iwahori--Hecke-Algebren von
+    klassischem Typ}. \\
+  Dissertation, RWTH Aachen 1994. \\
+Aachener Beitr\"age zur Mathematik {\bf 14}, Verlag der
+  Augustinus Buchhandlung, Aachen 1995, 64 pages.
+ISBN: 3-86073-423-7. \\
+  \Zbl{0834.20014}.
+\item
+{\em  Von Permutationscharakteren  und Markentafeln}.\\
+  Diplomarbeit, \mbox{RWTH} Aachen 1991.\\
+  (\href{https://web.archive.org/web/20210507103226/http://schmidt.nuigalway.ie/~goetz/pub/dpl.html}{archived copy})
+\saveenumi
+\end{enumerate}
+
+\bigskip
+%\clearpage
+{\bf Preprints.}
+\begin{enumerate}
+\loadenumi
+\item (with Eirini Chavli, Maria Chlouveraki and Kostas Psaromiligkos) \\
+  {The BMM symmetrising trace conjecture holds for all complex reflection groups}.\\
+  38 pages. \arxiv{2611.21912}.
+\item (with Eirini Chavli) \\
+  {The BMM Symmetrising Trace Conjecture for Families of Complex Reflection Groups of Rank Two}.\\
+  21 pages. \arxiv{2503.05259}.
+\item
+  {Quiver Presentations for Descent Algebras of Exceptional Type}.\\
+  25 pages.
+%\preprint{2008}{002}.
+\arxiv{0810.2743}.
+\saveenumi
+\end{enumerate}
+
+
+\end{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%
+%E  Emacs
+%%
+%%  Local Variables:
+%%  fill-column: 77
+%%  End:
+%%

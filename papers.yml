@@ -236,7 +236,9 @@
     <p>In this article we determine the character table of the generic Iwahori-Hecke algebra of type B. The main result follows from two deformations of the Murnaghan-Nakayama formula for the character values of symmetric groups. These two results are derived in the more general context of cyclotomic algebras of type B which have recently been defined by Broué and Malle and by Ariki and Koike.</p>
 
 - slug: chevie
-  match: "10.1007/s002000050027"
+  match: "10.1007/BF01190329"
+  abstract: |
+    <p>CHEVIE is a computer algebra package which collects data and programs for the representation theory of finite groups of Lie type and associated structures. We explain the theoretical and conceptual background of the various parts of CHEVIE and we show the usage of the system by means of explicit examples. More precisely, we have sections on Weyl groups and Iwahori–Hecke algebras, generic character tables of series of finite groups of Lie type, and cyclotomic algebras.</p>
 
 - slug: young-characters
   match: "10.1006/jabr.1994.1243"
@@ -269,6 +271,14 @@
   match: "Von Permutationscharakteren"
   figure: diplomarbeit.png
   figure_note: "From the thesis."
+  abstract_heading: Aus dem Vorwort
+  abstract_lang: de
+  abstract: |
+    <p>Zu den interessanten Eigenschaften einer Gruppe gehört sicherlich ihr Untergruppenverband. Ausgehend von der Charaktertafel einer Gruppe liefern die Permutationscharaktere erste Indizien für und gegen die Existenz bestimmter Untergruppen. Ein bisher ungelöstes Problem ist die Charakterisierung von Permutationscharakteren. Schon die Tatsache, daß die Einträge eines Permutationscharakters Fixpunktanzahlen sind, liefert einige notwendige Bedingungen wie die Nichtnegativität der Einträge. Doch muß ein Charakter, der die Bedingungen erfüllt, nicht notwendig ein Permutationscharakter sein.</p>
+    <p>Kapitel 1 beschreibt einen Algorithmus zur Aufzählung aller ganzzahligen Lösungen eines Systems von linearen Ungleichungen. Da sich einige der Bedingungen an Permutationscharaktere als Ungleichungen formulieren lassen, führt dieser Algorithmus zu einem Verfahren zur Aufzählung aller Charaktere, die diese Bedingungen erfüllen.</p>
+    <p>Eine vollständige Übersicht über die Konjugiertenklassen von Untergruppen gibt die von Burnside eingeführte Markentafel. Als Teilmatrix enthält sie die Liste aller tatsächlichen Permutationscharaktere. Kapitel 2 stellt ein Verfahren vor, das ausgehend von der Charaktertafel einer Gruppe und den Markentafeln ihrer maximalen Untergruppen ihre Markentafel schrittweise approximiert.</p>
+    <p>Beide Verfahren lassen sich prinzipiell auf beliebige endliche Gruppen anwenden, auch wenn sie zur Untersuchung einfacher Gruppen entwickelt wurden. Zu bedenken ist, daß einfache Gruppen in der Regel wesentlich weniger Klassen (sowohl von Elementen als auch von Untergruppen) haben, als nicht einfache Gruppen von vergleichbarer Ordnung.</p>
+    <p>Zwei Vertreter der sporadischen Gruppen bilden das Beispielmaterial. In beiden Kapiteln dient die kleine Mathieu–Gruppe \(M_{11}\) zur Veranschaulichung. Auf die größere und erst wesentlich später entdeckte Janko–Gruppe \(J_3\) werden abschließend die vorgestellten Methoden angewendet mit dem Ergebnis der vollständigen Beschreibung ihrer 137 Konjugiertenklassen von Untergruppen (Anhang A).</p>
 
 - slug: bmm-trace-conjecture
   match: "2611.21912"
