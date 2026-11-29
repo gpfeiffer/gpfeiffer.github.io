@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>CS2101 — Götz Pfeiffer</title>
+
+    <style>
+        :root {
+            --background: #ffffff;
+            --text: #30343b;
+            --muted: #68717d;
+            --accent: #315b7d;
+            --border: #e5e8eb;
+            --content-width: 900px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: var(--content-width);
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        header {
+            padding: 65px 0 35px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: normal;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            margin-top: 8px;
+            color: var(--muted);
+            font-size: 1.05rem;
+        }
+
+        nav {
+            margin-top: 30px;
+            display: flex;
+            gap: 28px;
+            flex-wrap: wrap;
+            font-family: Arial, sans-serif;
+            font-size: 0.9rem;
+        }
+
+        nav a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 45px 0 70px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            font-weight: normal;
+            color: var(--accent);
+        }
+
+        p {
+            margin: 0 0 15px;
+        }
+
+        a {
+            color: var(--accent);
+        }
+
+        .links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .links li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            padding: 22px 0 35px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding-top: 40px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            nav {
+                gap: 16px;
+            }
+
+            .container {
+                padding: 0 20px;
+            }
+        }
+
+        .course-meta {
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.85rem;
+            margin: -8px 0 15px;
+        }
+
+        h3 {
+            margin: 25px 0 10px;
+            font-size: 1.1rem;
+            font-weight: normal;
+        }
+
+        .materials {
+            padding-left: 0;
+            list-style: none;
+            margin: 0;
+        }
+
+        .materials li {
+            margin-bottom: 6px;
+        }
+
+        .materials .num {
+            display: inline-block;
+            min-width: 2.2em;
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.85rem;
+        }
+
+        .size {
+            color: var(--muted);
+            font-family: Arial, sans-serif;
+            font-size: 0.75rem;
+            margin-left: 6px;
+        }
+
+        .back {
+            font-family: Arial, sans-serif;
+            font-size: 0.85rem;
+            margin: 0 0 25px;
+        }
+
+        .back a {
+            text-decoration: none;
+        }
+
+        .modules {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .modules li {
+            margin-bottom: 28px;
+        }
+
+        .modules .title {
+            font-size: 1.15rem;
+        }
+
+        .modules p {
+            margin: 4px 0 0;
+        }
+
+        .modules .course-meta {
+            margin: 2px 0 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Götz Pfeiffer</h1>
+
+        <div class="subtitle">
+            Mathematics
+        </div>
+
+        <nav>
+            <a href="../../index.html">Home</a>
+            <a href="../../publications.html">Publications</a>
+            <a href="../../research.html">Research</a>
+            <a href="../../teaching.html">Teaching</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <p class="back"><a href="../../teaching.html">← Teaching</a></p>
+
+        <section>
+            <h2>CS2101: Programming for Science and Finance</h2>
+
+            <div class="course-meta">University of Galway · Semester 1, 2026–27</div>
+
+            <p>
+                Lecture notes for the module, written as Jupyter notebooks
+                and provided here as PDF.
+                The notebooks themselves are in the
+                <a href="https://github.com/gpfeiffer/cs2101.2026">cs2101.2026</a>
+                repository on GitHub.
+            </p>
+
+            <h3>Part I: Programming Foundations</h3>
+            <ul class="materials">
+                <li><span class="num">1.</span><a href="NB1_Programming_Foundations_I.pdf">Programming Foundations I</a><span class="size">PDF, 130 KB</span></li>
+                <li><span class="num">2.</span><a href="NB2_Programming_Foundations_II.pdf">Programming Foundations II</a><span class="size">PDF, 100 KB</span></li>
+                <li><span class="num">3.</span><a href="NB3_Programming_With_Objects_I.pdf">Programming with Objects I</a><span class="size">PDF, 110 KB</span></li>
+                <li><span class="num">4.</span><a href="NB4_Programming_With_Objects_II.pdf">Programming with Objects II</a><span class="size">PDF, 120 KB</span></li>
+            </ul>
+
+            <h3>Part II: Scientific Programming</h3>
+            <ul class="materials">
+                <li><span class="num">5.</span><a href="NB5_Scientific_Programming_I.pdf">Scientific Programming I</a><span class="size">PDF, 4.4 MB</span></li>
+                <li><span class="num">6.</span><a href="NB6_Scientific_Programming_II.pdf">Scientific Programming II</a><span class="size">PDF, 1.2 MB</span></li>
+                <li><span class="num">7.</span><a href="NB7_Functions_And_Data.pdf">Functions and Data</a><span class="size">PDF, 320 KB</span></li>
+                <li><span class="num">8.</span><a href="NB8_Numerical_Methods.pdf">Numerical Methods</a><span class="size">PDF, 230 KB</span></li>
+            </ul>
+
+            <h3>Part III: Programming for Finance</h3>
+            <ul class="materials">
+                <li><span class="num">9.</span><a href="NB9_Programming_For_Finance_I.pdf">Programming for Finance I</a><span class="size">PDF, 120 KB</span></li>
+                <li><span class="num">X.</span><a href="NBX_Programming_For_Finance_II.pdf">Programming for Finance II</a><span class="size">PDF, 410 KB</span></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        © Götz Pfeiffer
+    </footer>
+
+</div>
+
+</body>
+</html>
