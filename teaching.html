@@ -8,200 +8,7 @@
 
     <title>Teaching — Götz Pfeiffer</title>
 
-    <style>
-        :root {
-            --background: #ffffff;
-            --text: #30343b;
-            --muted: #68717d;
-            --accent: #315b7d;
-            --border: #e5e8eb;
-            --content-width: 900px;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            background: var(--background);
-            color: var(--text);
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: 17px;
-            line-height: 1.7;
-        }
-
-        .container {
-            max-width: var(--content-width);
-            margin: 0 auto;
-            padding: 0 30px;
-        }
-
-        header {
-            padding: 65px 0 35px;
-            border-bottom: 1px solid var(--border);
-        }
-
-        h1 {
-            margin: 0;
-            font-size: 2.5rem;
-            font-weight: normal;
-            letter-spacing: -0.5px;
-        }
-
-        .subtitle {
-            margin-top: 8px;
-            color: var(--muted);
-            font-size: 1.05rem;
-        }
-
-        nav {
-            margin-top: 30px;
-            display: flex;
-            gap: 28px;
-            flex-wrap: wrap;
-            font-family: Arial, sans-serif;
-            font-size: 0.9rem;
-        }
-
-        nav a {
-            color: var(--accent);
-            text-decoration: none;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        main {
-            padding: 45px 0 70px;
-        }
-
-        section {
-            margin-bottom: 40px;
-        }
-
-        h2 {
-            margin-bottom: 15px;
-            font-size: 1.4rem;
-            font-weight: normal;
-            color: var(--accent);
-        }
-
-        p {
-            margin: 0 0 15px;
-        }
-
-        a {
-            color: var(--accent);
-        }
-
-        .links {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-
-        .links li {
-            margin-bottom: 8px;
-        }
-
-        footer {
-            padding: 22px 0 35px;
-            border-top: 1px solid var(--border);
-            color: var(--muted);
-            font-family: Arial, sans-serif;
-            font-size: 0.8rem;
-        }
-
-        @media (max-width: 600px) {
-            header {
-                padding-top: 40px;
-            }
-
-            h1 {
-                font-size: 2rem;
-            }
-
-            nav {
-                gap: 16px;
-            }
-
-            .container {
-                padding: 0 20px;
-            }
-        }
-
-        .course-meta {
-            color: var(--muted);
-            font-family: Arial, sans-serif;
-            font-size: 0.85rem;
-            margin: -8px 0 15px;
-        }
-
-        h3 {
-            margin: 25px 0 10px;
-            font-size: 1.1rem;
-            font-weight: normal;
-        }
-
-        .materials {
-            padding-left: 0;
-            list-style: none;
-            margin: 0;
-        }
-
-        .materials li {
-            margin-bottom: 6px;
-        }
-
-        .materials .num {
-            display: inline-block;
-            min-width: 2.2em;
-            color: var(--muted);
-            font-family: Arial, sans-serif;
-            font-size: 0.85rem;
-        }
-
-        .size {
-            color: var(--muted);
-            font-family: Arial, sans-serif;
-            font-size: 0.75rem;
-            margin-left: 6px;
-        }
-
-        .back {
-            font-family: Arial, sans-serif;
-            font-size: 0.85rem;
-            margin: 0 0 25px;
-        }
-
-        .back a {
-            text-decoration: none;
-        }
-
-        .modules {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-
-        .modules li {
-            margin-bottom: 28px;
-        }
-
-        .modules .title {
-            font-size: 1.15rem;
-        }
-
-        .modules p {
-            margin: 4px 0 0;
-        }
-
-        .modules .course-meta {
-            margin: 2px 0 0;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -211,15 +18,13 @@
     <header>
         <h1>Götz Pfeiffer</h1>
 
-        <div class="subtitle">
-            Mathematics
-        </div>
+        <div class="subtitle">Mathematics · University of Galway</div>
 
         <nav>
             <a href="index.html">Home</a>
             <a href="publications.html">Publications</a>
             <a href="research.html">Research</a>
-            <a href="teaching.html">Teaching</a>
+            <a href="teaching.html" aria-current="page">Teaching</a>
         </nav>
     </header>
 
