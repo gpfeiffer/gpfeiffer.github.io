@@ -114,6 +114,20 @@
             font-size: 0.8rem;
         }
 
+        .portrait {
+            float: right;
+            width: 240px;
+            height: auto;
+            margin: 6px 0 20px 30px;
+            border-radius: 4px;
+        }
+
+        .welcome::after {
+            content: "";
+            display: block;
+            clear: both;
+        }
+
         @media (max-width: 600px) {
             header {
                 padding-top: 40px;
@@ -129,6 +143,14 @@
 
             .container {
                 padding: 0 20px;
+            }
+
+            .portrait {
+                float: none;
+                display: block;
+                width: 100%;
+                max-width: 320px;
+                margin: 0 0 20px;
             }
         }
     </style>
@@ -155,17 +177,35 @@
 
     <main>
 
-        <section>
+        <section class="welcome">
             <h2>Welcome</h2>
+
+            <img class="portrait" src="images/goetz.jpg" width="600" height="400"
+                 alt="Photo of Götz Pfeiffer">
 
             <p>
                 Welcome to my homepage.
             </p>
 
             <p>
-                I am a Mathematics Professor at the University of Galway.
+                I am a Mathematics Professor in the School of Mathematical
+                and Statistical Sciences at the University of Galway.
                 My research interests include algebra, representation
-                theory and combinatorics.
+                theory and combinatorics, and I enjoy problems where
+                computer calculations and theory go hand in hand.
+            </p>
+
+            <p>
+                I studied mathematics at RWTH Aachen, where I wrote my
+                Diplom thesis on permutation characters and tables of
+                marks (1991) and my doctoral thesis on character values
+                of Iwahori–Hecke algebras of classical type (1995).
+            </p>
+
+            <p>
+                I teach mathematics and programming. Lecture notes for
+                my current modules are on the
+                <a href="teaching.html">teaching</a> page.
             </p>
         </section>
 
@@ -205,7 +245,9 @@
                 <li><a href="https://orcid.org/0000-0002-4512-3819">ORCID</a>: 0000-0002-4512-3819</li>
                 <li><a href="https://mathscinet.ams.org/mathscinet/MRAuthorID/328305">MathSciNet</a> (subscription)</li>
                 <li><a href="https://zbmath.org/authors/pfeiffer.gotz">zbMATH Open</a></li>
+                <li><a href="https://scholar.google.com/citations?user=rsg5JwoAAAAJ">Google Scholar</a></li>
                 <li><a href="https://arxiv.org/a/pfeiffer_g_1">arXiv</a></li>
+                <li><a href="https://www.researchgate.net/profile/Goetz-Pfeiffer">ResearchGate</a></li>
                 <li><a href="https://www.mathgenealogy.org/id.php?id=50053">Mathematics Genealogy Project</a></li>
                 <li><a href="https://github.com/gpfeiffer">GitHub</a></li>
             </ul>
