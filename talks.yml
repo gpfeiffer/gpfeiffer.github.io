@@ -40,6 +40,25 @@
     of Howlett’s description of the normalizers of parabolic subgroups of
     a finite Coxeter group.</p>
 
+- file: athens25.pdf
+  date: 2025-06-30
+  day: false
+  title: Algorithmic Aspects of Finite Groups and their Representations
+  event: 8th MATH@NTUA Summer School
+  place: National Technical University of Athens
+  note: A mini-course of lectures, 30 June – 4 July 2025.
+  abstract: |
+    <p>According to the classification of finite simple groups, a finite
+    simple group is either cyclic, alternating, of Lie type, or one of 26
+    so-called sporadic simple groups. Theorems about finite groups can
+    often be reduced to the simple case, and the proof then might require
+    detailed investigation of individual groups.</p>
+    <p>In these lectures we will present and discuss some fundamental
+    algorithmic tools that are useful in finite group theory and
+    representation theory, with applications to some sporadic groups and
+    to the finite Coxeter groups that control the structure and
+    representation theory of finite groups of Lie type.</p>
+
 - file: prato23.pdf
   date: 2023-01-10
   day: false
