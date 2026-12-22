@@ -5,9 +5,12 @@
 <meta name="claude:search" content="An animated random graph that starts with isolated nodes and gains one random edge at a time until it is connected. Nodes in the same connected component share a colour, kept by a union-find structure whose find and union steps are spelled out beside the picture; the roots are ringed, the parent pointers can be shown as dashed arrows, and a button hides the edges that close cycles, leaving a spanning forest. Controls set the number of nodes and the speed; a chart follows the number of components and the size of the largest one. Also known as the Erdős–Rényi random graph process or the emergence of the giant component.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text&family=Inter:wght@400;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6eaeb);
-  --teal:light-dark(#0b5d63,#5fc3c9);--rule:light-dark(#d5d9dc,#2a3538);--mute:light-dark(#5b6268,#9aa5a8);
-  --panel:light-dark(#f4f6f7,#141e21);--single:light-dark(#b9c0c5,#4a5559)}
+:root{color-scheme:light dark;--bg:#ffffff;--ink:#14161a;--teal:#0b5d63;--rule:#d5d9dc;
+  --mute:#5b6268;--panel:#f4f6f7;--single:#b9c0c5}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1416;--ink:#e6eaeb;
+  --teal:#5fc3c9;--rule:#2a3538;--mute:#9aa5a8;--panel:#141e21;--single:#4a5559}}
+:root[data-theme=dark]{--bg:#0d1416;--ink:#e6eaeb;--teal:#5fc3c9;--rule:#2a3538;
+  --mute:#9aa5a8;--panel:#141e21;--single:#4a5559}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
@@ -54,6 +57,7 @@ h2{font-size:14px;font-weight:600;margin:0 0 4px}
 <aside>
 <div class="row">
 <button id="play">Pause</button><button id="step">Add edge</button><button id="reset">New graph</button>
+<button id="fit" aria-pressed="true">Fit</button>
 <button id="cyc" aria-pressed="false">Hide cycle edges</button>
 <button id="ptr" aria-pressed="false">Show parent pointers</button>
 </div>
@@ -144,7 +148,29 @@ function pull(l) {
 }
 function tick() {
   if (performance.now() < rampUntil) sim.force("link").strength(pull);
+  if (autoFit) fitStep(0.15);
   draw();
+}
+
+// the view: zoom and pan by wheel, pinch or dragging the background;
+// until then, and after "Fit", it follows the nodes so that all are seen
+let view = d3.zoomIdentity, autoFit = true;
+function fitStep(rate) {
+  if (!nodes || !nodes.length) return;
+  const [x0, x1] = d3.extent(nodes, d => d.x), [y0, y1] = d3.extent(nodes, d => d.y);
+  const pad = radius() + 12;
+  const k = Math.min(1.2, (W - 2 * pad) / Math.max(1, x1 - x0),
+    (H - 2 * pad) / Math.max(1, y1 - y0));
+  const tx = W / 2 - k * (x0 + x1) / 2, ty = H / 2 - k * (y0 + y1) / 2;
+  const mix = (a, b) => a + (b - a) * rate;
+  view = d3.zoomIdentity.translate(mix(view.x, tx), mix(view.y, ty))
+    .scale(mix(view.k, k));
+  cv.__zoom = view;                   // keep d3.zoom in step
+}
+function setFit(on) {
+  autoFit = on;
+  $("fit").setAttribute("aria-pressed", on);
+  if (on) { fitStep(1); draw(); }
 }
 
 function radius() { return n > 300 ? 3.5 : n > 120 ? 5 : 7; }
@@ -272,6 +298,7 @@ function draw() {
   ctx.save();
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   ctx.clearRect(0, 0, W, H);
+  ctx.setTransform(dpr * view.k, 0, 0, dpr * view.k, dpr * view.x, dpr * view.y);
   const r = radius(), now = performance.now();
   ctx.lineWidth = n > 300 ? 0.8 : 1.4;
   if (showPtrs) drawPointers(r, now);
@@ -409,7 +436,8 @@ window.claude?.hot?.snapshot?.(() => ({n: $("n").value, speed: $("speed").value}
 
 const pick = e => {
   const b = cv.getBoundingClientRect();
-  return sim.find(e.clientX - b.left, e.clientY - b.top, radius() + 6);
+  const [x, y] = view.invert([e.clientX - b.left, e.clientY - b.top]);
+  return sim.find(x, y, (radius() + 6) / view.k);
 };
 cv.addEventListener("mousemove", e => {
   hover = pick(e) || null;
@@ -431,14 +459,31 @@ cv.addEventListener("mouseleave", () => {
   tip.style.display = "none";
   draw();
 });
+// dragging a node moves it; dragging elsewhere pans (the drag is
+// registered first, so that it takes the gesture when there is a node)
 d3.select(cv).call(d3.drag()
-  .subject(e => pick(e.sourceEvent))
+  .container(cv)
+  .subject(e => {
+    const [x, y] = view.invert([e.x, e.y]);
+    const d = sim.find(x, y, (radius() + 8) / view.k);
+    return d && {d, x: view.applyX(d.x), y: view.applyY(d.y)};
+  })
   .on("start", e => { if (!e.active) sim.alphaTarget(0.3).restart(); })
-  .on("drag", e => { e.subject.fx = e.x; e.subject.fy = e.y; })
+  .on("drag", e => {
+    e.subject.d.fx = view.invertX(e.x);
+    e.subject.d.fy = view.invertY(e.y);
+  })
   .on("end", e => {
     if (!e.active) sim.alphaTarget(0);
-    e.subject.fx = e.subject.fy = null;
+    e.subject.d.fx = e.subject.d.fy = null;
   }));
+d3.select(cv).call(d3.zoom().scaleExtent([0.1, 8])
+  .on("zoom", e => {
+    view = e.transform;
+    if (e.sourceEvent && autoFit) setFit(false);
+    draw();
+  }));
+$("fit").addEventListener("click", () => setFit(true));
 
 const ro = new ResizeObserver(resize);
 ro.observe(stage);
